@@ -39,5 +39,3 @@ C:\new
 └───folder2
     └───folder3
 ```
-
-# test
