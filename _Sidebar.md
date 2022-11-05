@@ -1,4 +1,4 @@
-#### [Basic navigation](BasicNavigation)
+#### [Basic navigation](Basic Navigation)
 #### Tools:
 * 0 - Names Generator
   * 0 - [Generate names: CheckSum](CheckSum)
