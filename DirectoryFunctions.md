@@ -1,5 +1,22 @@
+<a name="CountFiles"></a>
+# Count files in every dirs
+
+This tool is used for count files in every directory and subdirectories.
+
+Data entered:
+- Extensions (empty for all or many separated by a space)
+- Folders (one or multiple)
+
+Example results:
+```
+"1" "B:\test\folder1"
+"1" "B:\test\folder2\folder3"
+"1" "B:\test\folder2"
+"1" "B:\test"
+```
+
 <a name="CloneFolderStructure"></a>
-# Directory Functions > Clone folder structure
+# Clone folder structure
 
 This tool is used for copy the complete directory structure.
 
