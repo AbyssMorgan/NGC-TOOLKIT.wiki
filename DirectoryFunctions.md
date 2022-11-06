@@ -1,7 +1,7 @@
 <a name="DeleteEmptyDirs"></a>
 # Delete empty dirs
 
-This tool is used for recursive delete all empty directories
+This tool is used for recursive delete all empty directories.
 
 Data entered:
 - Folders (one or multiple)
