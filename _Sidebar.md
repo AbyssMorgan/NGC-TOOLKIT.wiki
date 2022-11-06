@@ -37,4 +37,4 @@
   * 4 - [Update guard: Remove missing files](CheckFileIntegrity#UpdateRemoveMissing)
   * 5 - [Update guard: Add unknown files](CheckFileIntegrity#UpdateAddUnknown)
   * 6 - [Update guard: Update changed files](CheckFileIntegrity#UpdateChanged)
-* U - [Check for updates](CheckFileIntegrity#CheckForUpdates)
+* U - [Check for updates](CheckForUpdates)
