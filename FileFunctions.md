@@ -45,7 +45,7 @@ Data entered:
 
 Rules:
 - Ignore all extensions set in (AVE_IGNORE_VALIDATE_EXTENSIONS)[Config#AVE_IGNORE_VALIDATE_EXTENSIONS]
-- Ignore all file names set in (AVE_IGNORE_SCAN)[Config#AVE_IGNORE_SCAN]
+- Ignore all file names set in (AVE_IGNORE_VALIDATE_FILES)[Config#AVE_IGNORE_VALIDATE_FILES]
 
 Related tools
 - [Generate names: CheckSum](NamesGenerator#CheckSum})

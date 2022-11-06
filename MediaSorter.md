@@ -9,7 +9,9 @@ Data entered:
 - Folders (one or multiple)
 
 Rules:
-- The extension directory will be created in the specified folder.
+- The extension directory will be created in the specified input folder.
+
+
 
 <a name="SortExtension"></a>
 # Sort Files:  Extension
@@ -20,4 +22,54 @@ Data entered:
 - Folders (one or multiple)
 
 Rules:
-- The extension directory will be created in the specified folder.
+- The extension directory will be created in the specified input folder.
+
+
+
+<a name="SortGifAnimated"></a>
+# Sort Gif:    Animated
+
+This tool is used for split .gif with animation and without animation
+
+Data entered:
+- Folders (one or multiple)
+
+Rules:
+- The output directory will be created in the specified input folder.
+
+
+
+<a name="SortMedia"></a>
+# Sort Media:  Quality
+
+This tool is used for sort video/images by resolution / quality.
+
+Data entered:
+- Mode (Select a sort mode: Orientation: 'Vertical / Horizontal / Square' or/and Quality: 17280p .. 144p)
+- Folders (one or multiple)
+
+Rules:
+- The output directory will be created in the specified input folder.
+
+Config:
+- [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
+- [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned images extensions
+- [AVE_QUALITY_SUFFIX_HORIZONTAL](Config#AVE_QUALITY_SUFFIX_HORIZONTAL) - quality suffix
+- [AVE_QUALITY_SUFFIX_VERTICAL](Config#AVE_QUALITY_SUFFIX_VERTICAL) - quality suffix
+- [AVE_QUALITY_SUFFIX_SQUARE](Config#AVE_QUALITY_SUFFIX_SQUARE) - quality suffix
+
+
+
+<a name="SortImagesColor"></a>
+# Sort Images: Colors count
+
+This tool is used for sort images by color count.
+
+Data entered:
+- Folders (one or multiple)
+
+Rules:
+- The output directory will be created in processed file folder.
+
+Config:
+- [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned images extensions
