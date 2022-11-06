@@ -1,4 +1,6 @@
-#### [Basic navigation](Basic-Navigation)
+#### Informations:
+* [Basic navigation](Basic-Navigation)
+
 #### Tools:
 * 0 - [Names Generator](NamesGenerator)
   * 0 - [Generate names: CheckSum](NamesGenerator#CheckSum})
