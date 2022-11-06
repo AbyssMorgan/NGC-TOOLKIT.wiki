@@ -57,7 +57,7 @@ You can easy change configuration by edit config\user.ini
 		<td>String</td>
 		<td>md5 sha256 crc32 whirlpool srt ave-guard ave-pat</td>
 		<td>-</td>
-		<td>Ignore extensions when process [Validate CheckSum](FileFunctions#ValidateCheckSum)</td>
+		<td>Ignore extensions when process <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/FileFunctions#ValidateCheckSum">Validate CheckSum</a></td>
 	</tr>
 	<tr>
 		<td><a name="AVE_EXTENSION_TO_LOWER"></a>AVE_EXTENSION_TO_LOWER</td>
@@ -127,21 +127,21 @@ You can easy change configuration by edit config\user.ini
 		<td>String</td>
 		<td>p</td>
 		<td>-</td>
-		<td>Suffix added to folder name when use [Generate video: CheckSum/Orientation/Thumbnail](NamesGenerator#VideoGenerator)</td>
+		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/NamesGenerator#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
 	</tr>
 	<tr>
 		<td><a name="AVE_QUALITY_SUFFIX_SQUARE"></a>AVE_QUALITY_SUFFIX_SQUARE</td>
 		<td>String</td>
 		<td>p</td>
 		<td>-</td>
-		<td>Suffix added to folder name when use [Generate video: CheckSum/Orientation/Thumbnail](NamesGenerator#VideoGenerator)</td>
+		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/NamesGenerator#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
 	</tr>
 	<tr>
 		<td><a name="AVE_QUALITY_SUFFIX_VERTICAL"></a>AVE_QUALITY_SUFFIX_VERTICAL</td>
 		<td>String</td>
 		<td>p</td>
 		<td>-</td>
-		<td>Suffix added to folder name when use [Generate video: CheckSum/Orientation/Thumbnail](NamesGenerator#VideoGenerator)</td>
+		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/NamesGenerator#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
 	</tr>
 	<tr>
 		<td><a name="AVE_THUMBNAIL_COLUMN"></a>AVE_THUMBNAIL_COLUMN</td>
@@ -169,7 +169,7 @@ You can easy change configuration by edit config\user.ini
 		<td>String</td>
 		<td>desktop.ini</td>
 		<td>desktop.ini;.htaccess</td>
-		<td>Ignore file names when process [Validate CheckSum](FileFunctions#ValidateCheckSum)</td>
+		<td>Ignore file names when process <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/FileFunctions#ValidateCheckSum">Validate CheckSum</a></td>
 	</tr>
 	<tr>
 		<td><a name="AVE_SUBTITLES_LANGUAGE"></a>AVE_SUBTITLES_LANGUAGE</td>
