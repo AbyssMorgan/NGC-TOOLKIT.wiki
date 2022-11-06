@@ -49,7 +49,7 @@ Data entered:
 - Input folder
 - Output folder
 
-Example if you choose folder C:\test with structure
+Example if you choose folder C:\test with structure:
 ```
 C:\test
 ├───folder1
@@ -57,7 +57,7 @@ C:\test
     └───folder3
 ```
 
-Then entering the output as C:\new you got
+Then entering the output as C:\new you got:
 ```
 C:\new
 ├───folder1

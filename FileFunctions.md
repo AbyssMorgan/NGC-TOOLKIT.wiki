@@ -4,11 +4,11 @@
 This tool is used for delete/rename duplicate files compared by checksum or name.
 
 Data entered:
-- Mode: Compare mode and action performed when duplicate detected
+- Mode: Compare mode and action performed when duplicate detected.
 - Folders (one or multiple or .idx files)
 
 Rules:
-- If config (AVE_LOAD_IDX_CHECKSUM)[Config#AVE_LOAD_IDX_CHECKSUM] is set to true then files with the .idx extension passed to the folders parameter or located in folders will be loaded checksum / file lists
+- If config (AVE_LOAD_IDX_CHECKSUM)[Config#AVE_LOAD_IDX_CHECKSUM] is set to true then files with the .idx extension passed to the folders parameter or located in folders will be loaded checksum / file lists.
 
 IDX example:
 ```
