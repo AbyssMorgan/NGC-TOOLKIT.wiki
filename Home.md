@@ -1,5 +1,6 @@
 #### Informations:
 * [Basic navigation](Basic-Navigation)
+* [Config](Config)
 
 #### Tools:
 * 0 - [Names Generator](NamesGenerator)
