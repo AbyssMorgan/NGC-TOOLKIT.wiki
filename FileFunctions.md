@@ -40,7 +40,7 @@ Rules:
 This tool is used for validate file checksum.
 
 Data entered:
-- Mode: Choose the method of checking the checksum and the algorithm (optional)
+- Mode: Choose the method of checking the checksum and algorithm (optional)
 - Folders (one or multiple)
 
 Rules:

@@ -15,49 +15,49 @@ You can easy change configuration by edit config\user.ini
 		<td>ENUM</td>
 		<td>RENAME</td>
 		<td>RENAME / DELETE</td>
-		<td>-</td>
+		<td>Determine action after detect duplicate</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_DATA_FOLDER"></a>AVE_DATA_FOLDER"</td>
 		<td>String</td>
 		<td>%APPDATA%\AVE\Data</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Folder for generated data</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_EXTENSIONS_PHOTO"></a>AVE_EXTENSIONS_PHOTO</td>
 		<td>String</td>
 		<td>bmp avif gd2 gd gif jpeg jpg png tga wbmp webp xbm xpm</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Scanned image extensions</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_EXTENSIONS_VIDEO"></a>AVE_EXTENSIONS_VIDEO</td>
 		<td>String</td>
 		<td>avi mp4 webm wmv mkv</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Scanned video extensions</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_EXTENSIONS_AUDIO"></a>AVE_EXTENSIONS_AUDIO</td>
 		<td>String</td>
 		<td>mp3 ogg m4a wav aac</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Scanned audio extensions</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_EXTENSIONS_VIDEO_FOLLOW"></a>AVE_EXTENSIONS_VIDEO_FOLLOW</td>
 		<td>String</td>
 		<td>md5 sha256 crc32 whirlpool srt</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Scanned additional extensions</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_IGNORE_VALIDATE_EXTENSIONS"></a>AVE_IGNORE_VALIDATE_EXTENSIONS</td>
 		<td>String</td>
 		<td>md5 sha256 crc32 whirlpool srt ave-guard ave-pat</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Ignore extensions when process [Validate CheckSum](FileFunctions#ValidateCheckSum)</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_EXTENSION_TO_LOWER"></a>AVE_EXTENSION_TO_LOWER</td>
@@ -127,49 +127,49 @@ You can easy change configuration by edit config\user.ini
 		<td>String</td>
 		<td>p</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Suffix added to folder name when use [Generate video: CheckSum/Orientation/Thumbnail](NamesGenerator#VideoGenerator)</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_QUALITY_SUFFIX_SQUARE"></a>AVE_QUALITY_SUFFIX_SQUARE</td>
 		<td>String</td>
 		<td>p</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Suffix added to folder name when use [Generate video: CheckSum/Orientation/Thumbnail](NamesGenerator#VideoGenerator)</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_QUALITY_SUFFIX_VERTICAL"></a>AVE_QUALITY_SUFFIX_VERTICAL</td>
 		<td>String</td>
 		<td>p</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Suffix added to folder name when use [Generate video: CheckSum/Orientation/Thumbnail](NamesGenerator#VideoGenerator)</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_THUMBNAIL_COLUMN"></a>AVE_THUMBNAIL_COLUMN</td>
 		<td>Integer</td>
 		<td>6</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Determine number of thumbnail columns</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_THUMBNAIL_ROWS"></a>AVE_THUMBNAIL_ROWS</td>
 		<td>Integer</td>
 		<td>5</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Determine number of thumbnail rows</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_THUMBNAIL_WIDTH"></a>AVE_THUMBNAIL_WIDTH</td>
 		<td>Integer</td>
 		<td>2048</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Determine thumbnail total width</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_IGNORE_VALIDATE_FILES"></a>AVE_IGNORE_VALIDATE_FILES</td>
 		<td>String</td>
 		<td>desktop.ini</td>
-		<td>-</td>
-		<td>To add another value split them with ; character</td>
+		<td>desktop.ini;.htaccess</td>
+		<td>Ignore file names when process [Validate CheckSum](FileFunctions#ValidateCheckSum)</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_SUBTITLES_LANGUAGE"></a>AVE_SUBTITLES_LANGUAGE</td>
@@ -183,34 +183,34 @@ You can easy change configuration by edit config\user.ini
 		<td>Bool</td>
 		<td>true</td>
 		<td>true / false</td>
-		<td>-</td>
+		<td>Determine if check for updates when script init</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_CHECK_FOR_UPDATES_DAYS"></a>AVE_CHECK_FOR_UPDATES_DAYS</td>
 		<td>Integer</td>
 		<td>7</td>
 		<td>-</td>
-		<td>-</td>
+		<td>Determine every how many days to check for updates</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_LOG_EVENT"></a>AVE_LOG_EVENT</td>
 		<td>Bool</td>
 		<td>true</td>
 		<td>true / false</td>
-		<td>-</td>
+		<td>Determine if save event logs</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_LOG_ERROR"></a>AVE_LOG_ERROR</td>
 		<td>Bool</td>
 		<td>true</td>
 		<td>true / false</td>
-		<td>-</td>
+		<td>Determine if save error logs</td>
 	</tr>
 	<tr>
 		<td><a name="AVE_SHOW_LOGO"></a>AVE_SHOW_LOGO</td>
 		<td>Bool</td>
 		<td>true</td>
 		<td>true / false</td>
-		<td>-</td>
+		<td>Determine if show logo</td>
 	</tr>
 </table>

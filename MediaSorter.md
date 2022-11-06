@@ -53,7 +53,7 @@ Rules:
 
 Config:
 - [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
-- [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned images extensions
+- [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned image extensions
 - [AVE_QUALITY_SUFFIX_HORIZONTAL](Config#AVE_QUALITY_SUFFIX_HORIZONTAL) - quality suffix
 - [AVE_QUALITY_SUFFIX_VERTICAL](Config#AVE_QUALITY_SUFFIX_VERTICAL) - quality suffix
 - [AVE_QUALITY_SUFFIX_SQUARE](Config#AVE_QUALITY_SUFFIX_SQUARE) - quality suffix
@@ -72,4 +72,4 @@ Rules:
 - The output directory will be created in processed file folder.
 
 Config:
-- [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned images extensions
+- [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned image extensions

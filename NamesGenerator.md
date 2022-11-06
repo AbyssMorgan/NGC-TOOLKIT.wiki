@@ -1,0 +1,140 @@
+<a name="CheckSum"></a>
+# Generate names: CheckSum
+
+
+
+<a name="Number"></a>
+# Generate names: Number (Video/Images)
+
+This tool is used for rename video/images files into PREFIX_<number>_<number> format.
+
+Data entered:
+- Mode: Choose mode for operation (Single: folder/<files>, Group: folder/<element>/<files>)
+- Folders (one or multiple)
+
+Config:
+- [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions
+- [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned image extensions
+- [AVE_PART_SIZE](Config#AVE_PART_SIZE) - part size for mode: g1 and s1
+- [AVE_EXTENSION_TO_LOWER](Config#AVE_EXTENSION_TO_LOWER) - determine if auto change extension to lowercase
+- [AVE_PREFIX_PHOTO](Config#AVE_PREFIX_PHOTO) - prefix for images
+- [AVE_PREFIX_VIDEO](Config#AVE_PREFIX_VIDEO) - prefix for videos
+
+
+
+<a name="VideoGenerator"></a>
+# Generate video: CheckSum/Resolution/Thumbnail
+
+This tool is used for generate video CheckSum/Resolution/Thumbnail
+
+Data entered:
+- Mode: Choose mode for operation and algorithm (optional)
+- Folders (one or multiple)
+
+Rules:
+- If any of step are already done, then is skipped for specific file
+- All related files are renamed
+
+Config:
+- [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions
+- [AVE_HASH_TO_UPPER](Config#AVE_HASH_TO_UPPER) - save checksum in uppercase
+- [AVE_EXTENSIONS_VIDEO_FOLLOW](Config#AVE_EXTENSIONS_VIDEO) - rename related file names (exclude .srt is automatically renamed always due to different name)
+- [AVE_THUMBNAIL_COLUMN](Config#AVE_THUMBNAIL_COLUMN) - thumbnail columns
+- [AVE_THUMBNAIL_ROWS](Config#AVE_THUMBNAIL_ROWS) - thumbnail rows
+- [AVE_THUMBNAIL_WIDTH](Config#AVE_THUMBNAIL_WIDTH) - thumbnail total width
+
+
+
+<a name="GenerateSeriesName"></a>
+# Generate series name: S00E00 etc.
+
+This tool is used for escape file name to S00E00 formats
+
+Data entered:
+- Folders (one or multiple)
+
+Rules:
+- Replace Season into S
+- Replace Episode into E
+- Format: S{number}E{number}{whatever}E{number}{whatever}.{extension} -> S{number}E{number}E{number}.{extension}
+- Format: S{number}E{number}{whatever}.{extension} -> S{number}E{number}.{extension}
+- Format: [S{number}\.E{number}]{whatever}.{extension} -> S{number}E{number}.{extension}
+- Format: [S0.E{number}]{whatever}.{extension} -> S01E{number}.{extension}
+- Every not detected format are skipped
+
+Config:
+- [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions
+
+
+
+<a name="EscapeFileNameWWW"></a>
+# Escape file name (WWW)
+
+This tool is used for escape file name for WWW server
+
+Data entered:
+- Folders (one or multiple)
+
+Rules:
+- Double spaces reduce
+- Characters after escape: A-Z a-z 0-9 _ -
+
+Notice:
+- Be careful to prevent use on Japanese, Chinese, Korean, etc. file names
+
+
+
+<a name="PrettyFileName"></a>
+# Pretty file name
+
+This tool is used for make pretty file name.
+
+Data entered:
+- Folders (one or multiple)
+
+Rules:
+- Double spaces reduce
+- Replace nbsp into space
+- Replace _ and . into space
+- Remove characters: ; @ # ~ ! $ % ^ &
+
+
+
+<a name="RemoveYouTubeQualityTag"></a>
+# Remove YouTube quality tag
+
+This tool is used for remove Youtube quality tag from file name, example: (128kbit_AAC)
+
+Data entered:
+- Folders (one or multiple)
+
+Config:
+- [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions
+- [AVE_EXTENSIONS_AUDIO](Config#AVE_EXTENSIONS_AUDIO) - scanned audio extensions
+
+
+
+<a name="SeriesEpisodeEditor"></a>
+# Series episode editor
+
+This tool is used for rename multiple series files and change season or reorder episodes
+
+Data entered (Season editor):
+- Mode
+- Folder (one)
+- Current season (range 00 to 99)
+- New season (range 00 to 99)
+
+Data entered (Episode editor):
+- Mode
+- Folder (one)
+- Start (Episode, example: 01)
+- End (Episode, example: 10)
+- Step (example 5 or -5)
+
+Rules:
+- Filename must begin with the season and episode number in the format: S00E00{whatever}.{extension} or S00E000{whatever}.{extension}
+
+Config:
+- [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions
+- [AVE_EXTENSIONS_VIDEO_FOLLOW](Config#AVE_EXTENSIONS_VIDEO) - scanned additional extensions
