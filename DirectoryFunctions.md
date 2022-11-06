@@ -27,6 +27,9 @@ Data entered:
 - Extensions (empty for all or many separated by a space)
 - Folders (one or multiple)
 
+Config:
+- [AVE_FILE_COUNT_FORMAT](Config#AVE_FILE_COUNT_FORMAT) - output file format
+
 Example results:
 ```
 "1" "B:\test\folder1"
