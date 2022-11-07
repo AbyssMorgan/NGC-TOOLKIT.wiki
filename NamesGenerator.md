@@ -6,10 +6,10 @@
 <a name="Number"></a>
 # Generate names: Number (Video/Images)
 
-This tool is used for rename video/images files into PREFIX_<number>_<number> format.
+This tool is used for rename video/images files into PREFIX_{number}>_{number}> format.
 
 Data entered:
-- Mode: Choose mode for operation (Single: folder/<files>, Group: folder/<element>/<files>)
+- Mode: Choose mode for operation (Single: folder/{files}>, Group: folder/{element}>/{files})
 - Folders (one or multiple)
 
 Config:
@@ -58,7 +58,7 @@ Rules:
 - Replace Episode into E
 - Format: S{number}E{number}{whatever}E{number}{whatever}.{extension} -> S{number}E{number}E{number}.{extension}
 - Format: S{number}E{number}{whatever}.{extension} -> S{number}E{number}.{extension}
-- Format: [S{number}\.E{number}]{whatever}.{extension} -> S{number}E{number}.{extension}
+- Format: [S{number}.E{number}]{whatever}.{extension} -> S{number}E{number}.{extension}
 - Format: [S0.E{number}]{whatever}.{extension} -> S01E{number}.{extension}
 - Every not detected format are skipped
 
