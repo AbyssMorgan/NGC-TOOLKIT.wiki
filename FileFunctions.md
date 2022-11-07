@@ -8,7 +8,7 @@ Data entered:
 - Folders (one or multiple or .idx files)
 
 Rules:
-- If config (AVE_LOAD_IDX_CHECKSUM)[Config#AVE_LOAD_IDX_CHECKSUM] is set to true then files with the .idx extension passed to the folders parameter or located in folders will be loaded checksum / file lists.
+- If config [AVE_LOAD_IDX_CHECKSUM](Config#AVE_LOAD_IDX_CHECKSUM) is set to true then files with the .idx extension passed to the folders parameter or located in folders will be loaded checksum / file lists.
 
 IDX example:
 ```
@@ -44,8 +44,8 @@ Data entered:
 - Folders (one or multiple)
 
 Rules:
-- Ignore all extensions set in (AVE_IGNORE_VALIDATE_EXTENSIONS)[Config#AVE_IGNORE_VALIDATE_EXTENSIONS]
-- Ignore all file names set in (AVE_IGNORE_VALIDATE_FILES)[Config#AVE_IGNORE_VALIDATE_FILES]
+- Ignore all extensions set in [AVE_IGNORE_VALIDATE_EXTENSIONS](Config#AVE_IGNORE_VALIDATE_EXTENSIONS)
+- Ignore all file names set in [AVE_IGNORE_VALIDATE_FILES](Config#AVE_IGNORE_VALIDATE_FILES)
 
 Related tools
 - [Generate names: CheckSum](NamesGenerator#CheckSum})
