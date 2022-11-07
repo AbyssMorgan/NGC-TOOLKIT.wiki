@@ -6,10 +6,10 @@
 <a name="Number"></a>
 # Generate names: Number (Video/Images)
 
-This tool is used for rename video/images files into PREFIX_{number}>_{number}> format.
+This tool is used for rename video/images files into PREFIX_{number}_{number} format.
 
 Data entered:
-- Mode: Choose mode for operation (Single: folder/{files}>, Group: folder/{element}>/{files})
+- Mode: Choose mode for operation (Single: folder/{files}, Group: folder/{element}/{files})
 - Folders (one or multiple)
 
 Config:
