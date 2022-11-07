@@ -4,7 +4,7 @@
 
 #### Tools:
 * 0 - [Names Generator](NamesGenerator)
-  * 0 - [Generate names: CheckSum](NamesGenerator#CheckSum})
+  * 0 - [Generate names: CheckSum](NamesGenerator#CheckSum)
   * 1 - [Generate names: Number \(Video/Images\)](NamesGenerator#Number)
   * 2 - [Generate video: CheckSum/Orientation/Thumbnail](NamesGenerator#VideoGenerator)
   * 3 - [Generate series name: S00E00 etc.](NamesGenerator#GenerateSeriesName)

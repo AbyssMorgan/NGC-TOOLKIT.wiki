@@ -1,6 +1,20 @@
 <a name="CheckSum"></a>
 # Generate names: CheckSum
 
+This tool is used for rename any files into {prefix or no}{HASH}.{extension} format
+
+Data entered
+- Mode: Choose mode for operation and algorithm (optional), you can also make .idx file instead of rename files example mode: 0?l.
+
+Config:
+- [AVE_HASH_TO_UPPER](Config#AVE_HASH_TO_UPPER) - save checksum in uppercase
+- [AVE_ACTION_AFTER_DUPLICATE](Config#AVE_ACTION_AFTER_DUPLICATE) - determine action after detect duplicate
+- [AVE_EXTENSION_TO_LOWER](Config#AVE_EXTENSION_TO_LOWER) - determine if auto change extension to lowercase
+
+Related tools:
+- [Validate CheckSum](FileFunctions#ValidateCheckSum)
+- [Anti Duplicates](FileFunctions#AntiDuplicates)
+
 
 
 <a name="Number"></a>

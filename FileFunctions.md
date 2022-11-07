@@ -48,4 +48,4 @@ Rules:
 - Ignore all file names set in [AVE_IGNORE_VALIDATE_FILES](Config#AVE_IGNORE_VALIDATE_FILES)
 
 Related tools
-- [Generate names: CheckSum](NamesGenerator#CheckSum})
+- [Generate names: CheckSum](NamesGenerator#CheckSum)
