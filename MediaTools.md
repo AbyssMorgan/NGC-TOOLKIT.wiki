@@ -33,3 +33,22 @@ Support:
 
 Config:
 - [AVE_SUBTITLES_LANGUAGE](Config#AVE_SUBTITLES_LANGUAGE) - subtitles language code
+
+
+
+<a name="AvatarGenerator"></a>
+# Avatar Generator
+
+This tool is used for generate avatars from images.
+
+Data entered:
+- Input:  (one folder: different than output)
+- Output: (one folder: empty or not existing, different than input)
+- Width: (0 - no resize)
+
+Rules:
+- This tool copy full directory structure
+
+Config:
+- [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned image extensions
+- [AVE_AVATAR_GENERATOR_VARIANTS](Config#AVE_AVATAR_GENERATOR_VARIANTS) - distance variants

@@ -213,4 +213,11 @@ You can easy change configuration by edit config\user.ini
 		<td>true / false</td>
 		<td>Determine if show logo</td>
 	</tr>
+	<tr>
+		<td><a name="AVE_AVATAR_GENERATOR_VARIANTS"></a>AVE_AVATAR_GENERATOR_VARIANTS</td>
+		<td>String</td>
+		<td>1.0 1.5 1.75 2.0 2.5</td>
+		<td>Float separated by a space</td>
+		<td>Avatar generator distance variants</td>
+	</tr>
 </table>

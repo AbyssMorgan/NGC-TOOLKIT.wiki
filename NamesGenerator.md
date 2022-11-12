@@ -152,3 +152,36 @@ Rules:
 Config:
 - [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions
 - [AVE_EXTENSIONS_VIDEO_FOLLOW](Config#AVE_EXTENSIONS_VIDEO) - scanned additional extensions
+
+
+
+<a name="AddFileNamePrefixSuffix"></a>
+# Add file name prefix/suffix
+
+This tool is used for rename specific files extension and add name prefix or/and suffix
+
+Data entered:
+- Folders (one or multiple)
+- Extensions (Empty for all, separate with spaces for multiple)
+- Prefix (may be empty)
+- Suffix (may be empty)
+
+Rules:
+- All not allowed characters replace to empty
+- No action after duplicate
+
+
+
+<a name="RemoveKeywordsFromFileName"></a>
+# Remove keywords from file name
+
+This tool is used for rename specific files extension and add remove specific keywords
+
+Data entered:
+- Folders (one or multiple)
+- Extensions (Empty for all, separate with spaces for multiple)
+- Quantity (Put numbers how much keywords you want add to remove)
+- Keyword 1..N (keywords you want to remove)
+
+Rules:
+- No action after duplicate
