@@ -43,7 +43,7 @@
   * 6 - [Update guard: Update changed files](CheckFileIntegrity#UpdateChanged)
   * 7 - [Update guard: Update missing + unknown](CheckFileIntegrity#UpdateMissingAndUnknown)
 * 6 - [MySQL Tools](MySQLTools)
-  * 0 - [Configure connection](MySQLTools#ConfigureConnection)
+	* 0 - [Configure connection](MySQLTools#ConfigureConnection)
 	* 1 - [Remove connection](MySQLTools#RemoveConnection)
 	* 2 - [Open config folder](MySQLTools#OpenConfigFolder)
 	* 3 - [Show connections](MySQLTools#ShowConnections)
