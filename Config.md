@@ -239,6 +239,6 @@ You can easy change configuration by edit config\user.ini
 		<td>Integer</td>
 		<td>536870912</td>
 		<td>Bytes</td>
-		<td>Value for SET GLOBAL \`max_allowed_packet\`</td>
+		<td>Value for SET GLOBAL `max_allowed_packet`</td>
 	</tr>
 </table>
