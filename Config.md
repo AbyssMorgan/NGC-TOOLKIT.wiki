@@ -12,7 +12,7 @@ You can easy change configuration by edit config\user.ini
 	</tr>
 	<tr>
 		<td><a name="AVE_ACTION_AFTER_DUPLICATE"></a>AVE_ACTION_AFTER_DUPLICATE</td>
-		<td>ENUM</td>
+		<td>Enum</td>
 		<td>RENAME</td>
 		<td>RENAME / DELETE</td>
 		<td>Determine action after detect duplicate</td>
@@ -68,7 +68,7 @@ You can easy change configuration by edit config\user.ini
 	</tr>
 	<tr>
 		<td><a name="AVE_FILE_COUNT_FORMAT"></a>AVE_FILE_COUNT_FORMAT</td>
-		<td>ENUM</td>
+		<td>Enum</td>
 		<td>ARGUMENTS</td>
 		<td>ARGUMENTS / CSV</td>
 		<td>-</td>
@@ -219,5 +219,26 @@ You can easy change configuration by edit config\user.ini
 		<td>1.0 1.5 1.75 2.0 2.5</td>
 		<td>Float separated by a space</td>
 		<td>Avatar generator distance variants</td>
+	</tr>
+	<tr>
+		<td><a name="AVE_BACKUP_COMPRESS_LEVEL"></a>AVE_BACKUP_COMPRESS_LEVEL</td>
+		<td>Integer</td>
+		<td>5</td>
+		<td>0 - 9</td>
+		<td>Compression level</td>
+	</tr>
+	<tr>
+		<td><a name="AVE_BACKUP_COMPRESS_TYPE"></a>AVE_BACKUP_COMPRESS_TYPE</td>
+		<td>Enum</td>
+		<td>7z</td>
+		<td>7z / zip / bzip2 / gzip / tar / wim / xz</td>
+		<td>Compression type</td>
+	</tr>
+	<tr>
+		<td><a name="AVE_BACKUP_MAX_ALLOWED_PACKET"></a>AVE_BACKUP_MAX_ALLOWED_PACKET</td>
+		<td>Integer</td>
+		<td>536870912</td>
+		<td>Bytes</td>
+		<td>Value for SET GLOBAL \`max_allowed_packet\`</td>
 	</tr>
 </table>
