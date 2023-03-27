@@ -18,9 +18,9 @@ You can easy change configuration by edit config\user.ini
 		<td>Determine action after detect duplicate</td>
 	</tr>
 	<tr>
-		<td><a name="AVE_DATA_FOLDER"></a>AVE_DATA_FOLDER"</td>
+		<td><a name="AVE_DATA_FOLDER"></a>AVE_DATA_FOLDER</td>
 		<td>String</td>
-		<td>%APPDATA%\AVE\Data</td>
+		<td>%LOCALAPPDATA%\AVE\Data</td>
 		<td>-</td>
 		<td>Folder for generated data</td>
 	</tr>
@@ -41,7 +41,7 @@ You can easy change configuration by edit config\user.ini
 	<tr>
 		<td><a name="AVE_EXTENSIONS_AUDIO"></a>AVE_EXTENSIONS_AUDIO</td>
 		<td>String</td>
-		<td>mp3 ogg m4a wav aac</td>
+		<td>mp3 ogg m4a wav aac opus m4a</td>
 		<td>-</td>
 		<td>Scanned audio extensions</td>
 	</tr>
@@ -90,7 +90,7 @@ You can easy change configuration by edit config\user.ini
 	<tr>
 		<td><a name="AVE_LOG_FOLDER"></a>AVE_LOG_FOLDER</td>
 		<td>String</td>
-		<td>%APPDATA%\AVE\Logs</td>
+		<td>%LOCALAPPDATA%\AVE\Logs</td>
 		<td>-</td>
 		<td>-</td>
 	</tr>

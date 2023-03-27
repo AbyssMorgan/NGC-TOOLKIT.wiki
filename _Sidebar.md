@@ -49,4 +49,5 @@
 	* 3 - [Show connections](MySQLTools#ShowConnections)
 	* 4 - [Make backup](MySQLTools#MakeBackup)
 	* 5 - [Clone DB1 to DB2 \(overwrite\)](MySQLTools#MakeClone)
+* C - Open config folder
 * U - [Check for updates](CheckForUpdates)

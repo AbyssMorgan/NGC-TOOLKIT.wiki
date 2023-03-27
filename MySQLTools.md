@@ -16,7 +16,7 @@ Data entered:
 - Compress after backup (Y/N)
 
 Config:
-- Every mysql connection config is stored into "config/mysql/{label}.ini"
+- Every mysql connection config is stored into "%LOCALAPPDATA%/AVE/MySQL/{label}.ini"
 
 <a name="RemoveConnection"></a>
 # Remove connection
