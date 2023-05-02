@@ -241,4 +241,18 @@ You can easy change configuration by edit config\user.ini
 		<td>Bytes</td>
 		<td>Value for SET GLOBAL `max_allowed_packet`</td>
 	</tr>
+	<tr>
+		<td><a name="AVE_OPEN_LOG_EVENT"></a>AVE_OPEN_LOG_EVENT</td>
+		<td>Bool</td>
+		<td>true</td>
+		<td>true / false</td>
+		<td>Specify whether the event log should be opened after the task is completed</td>
+	</tr>
+	<tr>
+		<td><a name="AVE_CSV_SEPARATOR"></a>AVE_CSV_SEPARATOR</td>
+		<td>String</td>
+		<td>;</td>
+		<td>-</td>
+		<td>CSV Separator</td>
+	</tr>
 </table>

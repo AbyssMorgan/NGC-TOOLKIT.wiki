@@ -52,3 +52,20 @@ Rules:
 Config:
 - [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned image extensions
 - [AVE_AVATAR_GENERATOR_VARIANTS](Config#AVE_AVATAR_GENERATOR_VARIANTS) - distance variants
+
+
+
+<a name="VideoFetchMediaInfo"></a>
+# Video: Fetch media info
+
+This tools is used for get media info and write into csv format file
+
+Data entered:
+- Input:  (one folder)
+
+Config:
+- [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
+- [AVE_CSV_SEPARATOR](Config#AVE_CSV_SEPARATOR) - csv separator
+- [AVE_QUALITY_SUFFIX_HORIZONTAL](Config#AVE_QUALITY_SUFFIX_HORIZONTAL) - quality suffix
+- [AVE_QUALITY_SUFFIX_VERTICAL](Config#AVE_QUALITY_SUFFIX_VERTICAL) - quality suffix
+- [AVE_QUALITY_SUFFIX_SQUARE](Config#AVE_QUALITY_SUFFIX_SQUARE) - quality suffix

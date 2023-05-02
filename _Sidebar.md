@@ -33,6 +33,7 @@
   * 0 - [Merge:  Video + Audio](MediaTools#MergeVideoAudio)
   * 1 - [Merge:  Video + SRT](MediaTools#MergeVideoSubtitles)
   * 2 - [Avatar generator](MediaTools#AvatarGenerator)
+  * 3 - [Video: Fetch media info](MediaTools#VideoFetchMediaInfo)
 * 5 - [Check File Integrity](CheckFileIntegrity)
   * 0 - [Create pattern](CheckFileIntegrity#CreatePattern)
   * 1 - [Generate guard](CheckFileIntegrity#GuardGenerate)
