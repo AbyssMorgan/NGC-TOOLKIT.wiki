@@ -69,3 +69,22 @@ Config:
 - [AVE_QUALITY_SUFFIX_HORIZONTAL](Config#AVE_QUALITY_SUFFIX_HORIZONTAL) - quality suffix
 - [AVE_QUALITY_SUFFIX_VERTICAL](Config#AVE_QUALITY_SUFFIX_VERTICAL) - quality suffix
 - [AVE_QUALITY_SUFFIX_SQUARE](Config#AVE_QUALITY_SUFFIX_SQUARE) - quality suffix
+
+
+
+<a name="ImageConverter"></a>
+# Image Converter
+
+This tool is used for convert images.
+
+Data entered:
+- Mode:   Choose output file format
+- Input:  (one folder: different than output)
+- Output: (one folder: empty or not existing, different than input)
+
+Rules:
+- This tool copy full directory structure
+- This tool will inform you when input folder contains unsupported files
+
+Config:
+- [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned image extensions

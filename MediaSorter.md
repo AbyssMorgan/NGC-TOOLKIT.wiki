@@ -73,3 +73,19 @@ Rules:
 
 Config:
 - [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned image extensions
+
+
+
+<a name="SortVideosAutoDetectSeriesName"></a>
+# Sort Videos: Auto detect series name
+
+This tool is used for sort series files by detect name prefix before S00E00 tag
+
+Data entered:
+- Input:  (one folder)
+
+Rules:
+- The output directory will be created in processed file folder.
+
+Config:
+- [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions (Can be extended with all ffmpeg supported extensions)

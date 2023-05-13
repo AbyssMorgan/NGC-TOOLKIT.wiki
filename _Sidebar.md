@@ -24,6 +24,7 @@
   * 2 - [Sort Gif:    Animated](MediaSorter#SortGifAnimated)
   * 3 - [Sort Media:  Quality](MediaSorter#SortMedia)
   * 4 - [Sort Images: Colors count](MediaSorter#SortImagesColor)
+  * 5 - [Sort Videos: Auto detect series name](MediaSorter#SortVideosAutoDetectSeriesName)
 * 3 - [Directory Functions](DirectoryFunctions)
   * 0 - [Delete empty dirs](DirectoryFunctions#DeleteEmptyDirs)
   * 1 - [Force load icon \(desktop.ini\)](DirectoryFunctions#ForceLoadIcon)
@@ -34,6 +35,7 @@
   * 1 - [Merge:  Video + SRT](MediaTools#MergeVideoSubtitles)
   * 2 - [Avatar generator](MediaTools#AvatarGenerator)
   * 3 - [Video: Fetch media info](MediaTools#VideoFetchMediaInfo)
+  * 4 - [Image Converter](MediaTools#ImageConverter)
 * 5 - [Check File Integrity](CheckFileIntegrity)
   * 0 - [Create pattern](CheckFileIntegrity#CreatePattern)
   * 1 - [Generate guard](CheckFileIntegrity#GuardGenerate)
@@ -51,4 +53,5 @@
   * 4 - [Make backup](MySQLTools#MakeBackup)
   * 5 - [Clone DB1 to DB2 \(overwrite\)](MySQLTools#MakeClone)
 * C - Open config folder
+* H - Show documentation
 * U - [Check for updates](CheckForUpdates)
