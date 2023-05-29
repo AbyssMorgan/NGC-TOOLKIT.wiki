@@ -14,6 +14,7 @@ Config:
 Related tools:
 - [Validate CheckSum](FileFunctions#ValidateCheckSum)
 - [Anti Duplicates](FileFunctions#AntiDuplicates)
+- [AVE_DATA_FOLDER](https://github.com/AbyssMorgan/AVE-PHP/wiki/config#AVE_DATA_FOLDER) - output data folder
 
 
 

@@ -29,6 +29,7 @@ Data entered:
 
 Config:
 - [AVE_FILE_COUNT_FORMAT](Config#AVE_FILE_COUNT_FORMAT) - output file format
+- [AVE_DATA_FOLDER](https://github.com/AbyssMorgan/AVE-PHP/wiki/config#AVE_DATA_FOLDER) - output data folder
 
 Example results:
 ```

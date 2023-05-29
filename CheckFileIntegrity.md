@@ -42,6 +42,9 @@ Data entered:
 Rules:
 - .ave-guard must be placed into input folder.
 
+Config:
+- [AVE_DATA_FOLDER](https://github.com/AbyssMorgan/AVE-PHP/wiki/config#AVE_DATA_FOLDER) - output data folder
+
 
 
 <a name="GetFilesTree"></a>
