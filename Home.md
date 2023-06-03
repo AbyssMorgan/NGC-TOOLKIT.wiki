@@ -2,6 +2,10 @@
 * [Basic navigation](Basic-Navigation)
 * [Config](Config)
 
+#### Additional configuration
+* [MySQL Tools Config File](MySQLToolsConfigFile)
+* [MySQL Tools Curl Callback](MySQLToolsCurlCallback)
+
 #### Tools:
 * 0 - [Names Generator](NamesGenerator)
   * 0 - [Generate names: CheckSum](NamesGenerator#CheckSum)
@@ -18,6 +22,7 @@
   * 0 - [Anti Duplicates](FileFunctions#AntiDuplicates)
   * 1 - [Extension Change](FileFunctions#ExtensionChange)
   * 2 - [Validate CheckSum](FileFunctions#ValidateCheckSum)
+  * 3 - [Random File Generator](FileFunctions#RandomFileGenerator)
 * 2 - [Media Sorter](MediaSorter)
   * 0 - [Sort Files:  Date](MediaSorter#SortDate)
   * 1 - [Sort Files:  Extension](MediaSorter#SortExtension)
@@ -26,9 +31,9 @@
   * 4 - [Sort Images: Colors count](MediaSorter#SortImagesColor)
   * 5 - [Sort Videos: Auto detect series name](MediaSorter#SortVideosAutoDetectSeriesName)
 * 3 - [Directory Functions](DirectoryFunctions)
-  * 0 - [Delete empty dirs](DirectoryFunctions#DeleteEmptyDirs)
+  * 0 - [Delete empty folders](DirectoryFunctions#DeleteEmptyFolders)
   * 1 - [Force load icon \(desktop.ini\)](DirectoryFunctions#ForceLoadIcon)
-  * 2 - [Count files in every dirs](DirectoryFunctions#CountFiles)
+  * 2 - [Count files in every folder](DirectoryFunctions#CountFiles)
   * 3 - [Clone folder structure](DirectoryFunctions#CloneFolderStructure)
 * 4 - [Media Tools](MediaTools)
   * 0 - [Merge:  Video + Audio](MediaTools#MergeVideoAudio)
@@ -52,6 +57,14 @@
   * 3 - [Show connections](MySQLTools#ShowConnections)
   * 4 - [Make backup](MySQLTools#MakeBackup)
   * 5 - [Clone DB1 to DB2 \(overwrite\)](MySQLTools#MakeClone)
-* C - Open config folder
-* H - Show documentation
-* U - [Check for updates](CheckForUpdates)
+  * 6 - [Open backup folder](MySQLTools#OpenBackupFolder)
+  * 7 - [MySQL Console](MySQLTools#MySQLConsole)
+  * 8 - [Backup selected tables](MySQLTools#BackupSelectedTables)
+* H - Help
+  * 0 - Show documentation
+  * 1 - Open config folder
+  * 2 - Open logs folder
+  * 3 - Open data folder
+  * 4 - Open program folder
+  * 5 - Check for updates
+  * 6 - Restore default settings

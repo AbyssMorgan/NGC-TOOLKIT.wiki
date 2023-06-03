@@ -1,6 +1,6 @@
 # Config
 
-You can easy change configuration by edit config\user.ini
+For locate configuration file, run AVE-PHP and select tool H.1, then edit config.ini
 
 <table>
 	<tr>
@@ -92,13 +92,6 @@ You can easy change configuration by edit config\user.ini
 		<td>String</td>
 		<td>%LOCALAPPDATA%\AVE\Logs</td>
 		<td>-</td>
-		<td>-</td>
-	</tr>
-	<tr>
-		<td><a name="AVE_MAX_MEMORY_LIMIT"></a>AVE_MAX_MEMORY_LIMIT</td>
-		<td>String</td>
-		<td>1G</td>
-		<td>{value}M {value}G</td>
 		<td>-</td>
 	</tr>
 	<tr>
@@ -254,5 +247,19 @@ You can easy change configuration by edit config\user.ini
 		<td>;</td>
 		<td>-</td>
 		<td>CSV Separator</td>
+	</tr>
+	<tr>
+		<td><a name="AVE_COLOR"></a>AVE_COLOR</td>
+		<td>String</td>
+		<td>9F</td>
+		<td>Windows CMD colors</td>
+		<td>Sets the color of the console</td>
+	</tr>
+	<tr>
+		<td><a name="AVE_WRITE_BUFFER_SIZE"></a>AVE_WRITE_BUFFER_SIZE</td>
+		<td>String</td>
+		<td>64 MB</td>
+		<td>Integer + unit: B, KB, MB, GB, TB, PB, EB, ZB, YB</td>
+		<td>Determine how much bytes will be buffered before write into file</td>
 	</tr>
 </table>

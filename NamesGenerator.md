@@ -92,7 +92,7 @@ Data entered:
 
 Rules:
 - Double spaces reduce
-- Characters after escape: A-Z a-z 0-9 _ -
+- Characters after escape: A-Z a-z 0-9 _ - .
 
 Notice:
 - Be careful to prevent use on Japanese, Chinese, Korean, etc. file names
@@ -106,12 +106,12 @@ This tool is used for make pretty file name.
 
 Data entered:
 - Folders (one or multiple)
+- Flags (type in one line, default BC)
 
 Rules:
+- Basic replacement: (Replace _ and . and nbsp into space and replace unicode equivalents)
+- Basic remove: (Remove special characters: ; @ # ~ ! $ % ^ & and unicode equivalents)
 - Double spaces reduce
-- Replace nbsp into space
-- Replace _ and . into space
-- Remove characters: ; @ # ~ ! $ % ^ &
 
 
 
@@ -181,7 +181,7 @@ This tool is used for rename specific files extension and add remove specific ke
 Data entered:
 - Folders (one or multiple)
 - Extensions (Empty for all, separate with spaces for multiple)
-- Quantity (Put numbers how much keywords you want add to remove)
+- Quantity (Put numbers how much keywords you want remove)
 - Keyword 1..N (keywords you want to remove)
 
 Rules:

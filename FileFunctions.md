@@ -49,3 +49,24 @@ Rules:
 
 Related tools
 - [Generate names: CheckSum](NamesGenerator#CheckSum)
+
+
+
+<a name="RandomFileGenerator"></a>
+# Random File Generator
+
+This tool is used for generate random files.
+
+Data entered:
+- Mode (Select the file generation mode)
+- Size (Size for single/multiple files depends to mode)
+- Quantity (for multiple files only)
+- Folder (one output folder)
+
+Rules:
+- If output file already exists then tool will remove file before create new
+- Created file reserves disk space
+- File names will be always in following format "AVE-RANDOM-<32 bytes>.tmp"
+
+Config:
+- [AVE_WRITE_BUFFER_SIZE](Config#AVE_WRITE_BUFFER_SIZE) - write buffer size

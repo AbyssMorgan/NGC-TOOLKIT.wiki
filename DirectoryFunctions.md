@@ -1,5 +1,5 @@
-<a name="DeleteEmptyDirs"></a>
-# Delete empty dirs
+<a name="DeleteEmptyFolders"></a>
+# Delete empty folders
 
 This tool is used for recursive delete all empty directories.
 
@@ -19,7 +19,7 @@ Data entered:
 
 
 <a name="CountFiles"></a>
-# Count files in every dirs
+# Count files in every folder
 
 This tool is used for count files in every directory and subdirectories.
 
