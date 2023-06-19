@@ -122,4 +122,11 @@ For locate configuration file, run AVE-PHP and select tool 6.2, then edit \<labe
 		<td>-</td>
 		<td>Determine backup folder date format</td>
 	</tr>
+	<tr>
+		<td><a name="BACKUP_LOCK_TABLES"></a>BACKUP_LOCK_TABLES</td>
+		<td>Bool</td>
+		<td>false</td>
+		<td>true / false</td>
+		<td>Determine if lock tabled during backup</td>
+	</tr>
 </table>

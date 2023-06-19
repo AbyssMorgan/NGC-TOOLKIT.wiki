@@ -14,6 +14,7 @@ Data entered:
 - Backup structure (Y/N)
 - Backup data (Y/N)
 - Compress after backup (Y/N)
+- Lock tables during background backup (Y/N)
 
 Config:
 - Every mysql connection config is stored into "%LOCALAPPDATA%/AVE/MySQL/{label}.ini"
@@ -28,7 +29,7 @@ Config:
 This tool is used for remove connection config.
 
 Data entered:
-- Label
+- Label / ID
 
 
 
@@ -49,11 +50,12 @@ This tool is used for show connection list.
 <a name="MakeBackup"></a>
 # Make backup
 
-This tool is used for make backup.
+This tool is used for make full database backup.
 
 Data entered:
-- Label
+- Label / ID
 - Toggle website into maintenance (only if curl callback is configured)
+- Lock tables during backup (Y/N)
 
 Rules:
 - If export fail, then table will be skipped
@@ -70,9 +72,10 @@ Config:
 This tool is used for clone database 1 into database 2.
 
 Data entered:
-- Source label
+- Source label / ID
 - Toggle website into maintenance (only if curl callback is configured)
-- Destination label
+- Lock tables during clone (Y/N)
+- Destination label / ID
 - Try call SET GLOBAL \`max_allowed_packet\` = '?'; (Y/N)
 
 Rules:
@@ -90,7 +93,7 @@ Config:
 This tool is used for open backup folder.
 
 Data entered:
-- Label
+- Label / ID
 
 
 
@@ -100,7 +103,7 @@ Data entered:
 This tool is used for connect directly to database then use SQL queries.
 
 Data entered:
-- Label
+- Label / ID
 - MySQL: query or internal command (\@exit / \@close / \@open)
 
 Config:
@@ -108,15 +111,137 @@ Config:
 
 
 
-<a name="BackupSelectedTables"></a>
-# Backup selected tables
+<a name="BackupSelectedTablesStructure"></a>
+# Backup selected tables structure
 
-This tool is used for make backup for selected tabled.
+This tool is used for make backup for selected tables structure.
 
 Data entered:
-- Label
+- Label / ID
 - Toggle website into maintenance (only if curl callback is configured)
-- Tables (One or multiple separated by space, escaped by double quotes ")
+- Compress backup (Y/N)
+- Names (One or multiple separated by space, escaped by double quotes ")
+
+Rules:
+- If export fail, then table will be skipped
+
+Config:
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+
+
+
+<a name="BackupSelectedTablesData"></a>
+# Backup selected tables data
+
+This tool is used for make backup for selected tables data.
+
+Data entered:
+- Label / ID
+- Toggle website into maintenance (only if curl callback is configured)
+- Lock tables during backup (Y/N)
+- Compress backup (Y/N)
+- Names (One or multiple separated by space, escaped by double quotes ")
+
+Rules:
+- If export fail, then table will be skipped
+
+Config:
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+
+
+
+<a name="BackupSelectedViews"></a>
+# Backup selected views
+
+This tool is used for make backup for selected views.
+
+Data entered:
+- Label / ID
+- Toggle website into maintenance (only if curl callback is configured)
+- Compress backup (Y/N)
+- Names (One or multiple separated by space, escaped by double quotes ")
+
+Rules:
+- If export fail, then table will be skipped
+
+Config:
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+
+
+
+<a name="BackupSelectedFunctions"></a>
+# Backup selected functions
+
+This tool is used for make backup for selected functions.
+
+Data entered:
+- Label / ID
+- Toggle website into maintenance (only if curl callback is configured)
+- Compress backup (Y/N)
+- Names (One or multiple separated by space, escaped by double quotes ")
+
+Rules:
+- If export fail, then table will be skipped
+
+Config:
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+
+
+
+<a name="BackupSelectedProcedures"></a>
+# Backup selected procedures
+
+This tool is used for make backup for selected procedures.
+
+Data entered:
+- Label / ID
+- Toggle website into maintenance (only if curl callback is configured)
+- Compress backup (Y/N)
+- Names (One or multiple separated by space, escaped by double quotes ")
+
+Rules:
+- If export fail, then table will be skipped
+
+Config:
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+
+
+
+<a name="BackupSelectedEvents"></a>
+# Backup selected events
+
+This tool is used for make backup for selected events.
+
+Data entered:
+- Label / ID
+- Toggle website into maintenance (only if curl callback is configured)
+- Compress backup (Y/N)
+- Names (One or multiple separated by space, escaped by double quotes ")
+
+Rules:
+- If export fail, then table will be skipped
+
+Config:
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+
+
+
+<a name="BackupSelectedTriggers"></a>
+# Backup selected triggers
+
+This tool is used for make backup for selected triggers.
+
+Data entered:
+- Label / ID
+- Toggle website into maintenance (only if curl callback is configured)
+- Compress backup (Y/N)
+- Names (One or multiple separated by space, escaped by double quotes ")
 
 Rules:
 - If export fail, then table will be skipped

@@ -48,7 +48,7 @@ Rules:
 - Ignore all file names set in [AVE_IGNORE_VALIDATE_FILES](Config#AVE_IGNORE_VALIDATE_FILES)
 
 Related tools
-- [Generate names: CheckSum](NamesGenerator#CheckSum)
+- [Generate names: CheckSum](FileNamesEditor#CheckSum)
 
 
 
@@ -61,12 +61,29 @@ Data entered:
 - Mode (Select the file generation mode)
 - Size (Size for single/multiple files depends to mode)
 - Quantity (for multiple files only)
-- Folder (one output folder)
+- Output (one output folder)
 
 Rules:
 - If output file already exists then tool will remove file before create new
 - Created file reserves disk space
 - File names will be always in following format "AVE-RANDOM-<32 bytes>.tmp"
+
+Config:
+- [AVE_WRITE_BUFFER_SIZE](Config#AVE_WRITE_BUFFER_SIZE) - write buffer size
+
+
+
+<a name="OverwriteFoldersContent"></a>
+# Overwrite folders content
+
+This tool is used for overwrite all files in folders, without change file structure and size.
+
+Data entered:
+- Folders (one or multiple)
+
+Rules:
+- Preserve folders structure
+- Preserve file size
 
 Config:
 - [AVE_WRITE_BUFFER_SIZE](Config#AVE_WRITE_BUFFER_SIZE) - write buffer size

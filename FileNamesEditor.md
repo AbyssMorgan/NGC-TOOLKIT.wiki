@@ -179,10 +179,30 @@ Rules:
 This tool is used for rename specific files extension and add remove specific keywords
 
 Data entered:
+- Mode
 - Folders (one or multiple)
 - Extensions (Empty for all, separate with spaces for multiple)
-- Quantity (Put numbers how much keywords you want remove)
-- Keyword 1..N (keywords you want to remove)
+- Mode 0: Quantity (Put numbers how much keywords you want remove)
+- Mode 0: Keyword 1..N (keywords you want to remove)
+- Mode 1: Keywords file
 
 Rules:
 - No action after duplicate
+- Trim name after remove all keywords
+
+
+
+<a name="InsertStringIntoFileName"></a>
+# Insert string into file name
+
+This tool is used for insert string into file name
+
+Data entered:
+- Offset
+- String (single string, may contain spaces)
+- Folders (one or multiple)
+- Extensions (Empty for all, separate with spaces for multiple)
+
+Rules:
+- No action after duplicate
+- Validate string offset per file name

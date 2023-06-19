@@ -120,21 +120,21 @@ For locate configuration file, run AVE-PHP and select tool H.1, then edit config
 		<td>String</td>
 		<td>p</td>
 		<td>-</td>
-		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/NamesGenerator#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
+		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/FileNamesEditor#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
 	</tr>
 	<tr>
 		<td><a name="AVE_QUALITY_SUFFIX_SQUARE"></a>AVE_QUALITY_SUFFIX_SQUARE</td>
 		<td>String</td>
 		<td>p</td>
 		<td>-</td>
-		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/NamesGenerator#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
+		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/FileNamesEditor#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
 	</tr>
 	<tr>
 		<td><a name="AVE_QUALITY_SUFFIX_VERTICAL"></a>AVE_QUALITY_SUFFIX_VERTICAL</td>
 		<td>String</td>
 		<td>p</td>
 		<td>-</td>
-		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/NamesGenerator#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
+		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/FileNamesEditor#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
 	</tr>
 	<tr>
 		<td><a name="AVE_THUMBNAIL_COLUMN"></a>AVE_THUMBNAIL_COLUMN</td>
