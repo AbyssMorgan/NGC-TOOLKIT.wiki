@@ -1,11 +1,11 @@
 <a name="MergeVideoAudio"></a>
-# Merge:  Video + Audio
+# Merge: Video + Audio
 
 This tool is used for merge video channel from one folder and audio from second folder.
 
 Data entered:
-- Video:  (one folder: different than audio)
-- Audio:  (one folder: different than video)
+- Video: (one folder: different than audio)
+- Audio: (one folder: different than video)
 - Output: (one folder: empty or not existing, different than video and audio)
 
 Rules:
@@ -17,12 +17,12 @@ Support:
 
 
 <a name="MediaTools"></a>
-# Merge:  Video + SRT
+# Merge: Video + SRT
 
 This tool is used for merge video and subtitles in .srt format.
 
 Data entered:
-- Input:  (one folder: different than output)
+- Input: (one folder: different than output)
 - Output: (one folder: empty or not existing, different than input)
 
 Rules:
@@ -42,7 +42,7 @@ Config:
 This tool is used for generate avatars from images.
 
 Data entered:
-- Input:  (one folder: different than output)
+- Input: (one folder: different than output)
 - Output: (one folder: empty or not existing, different than input)
 - Width: (0 - no resize)
 
@@ -61,7 +61,7 @@ Config:
 This tools is used for get media info and write into csv format file
 
 Data entered:
-- Input:  (one folder)
+- Input: (one folder)
 
 Config:
 - [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
@@ -74,13 +74,13 @@ Config:
 
 
 <a name="ImageConverter"></a>
-# Image Converter
+# Image converter
 
 This tool is used for convert images.
 
 Data entered:
-- Mode:   Choose output file format
-- Input:  (one folder: different than output)
+- Mode: Choose output file format
+- Input: (one folder: different than output)
 - Output: (one folder: empty or not existing, different than input)
 
 Rules:

@@ -249,3 +249,42 @@ Rules:
 Config:
 - [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
 - [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+
+
+
+<a name="FetchDataBaseInfo"></a>
+# Fetch data base info
+
+This tool is used for export data base info into csv file.
+
+Informations exported:
+- Table
+- Engine
+- Collation
+- Rows
+- Data size
+- Data size (Bytes)
+- Index size
+- Index size (Bytes)
+- Row format
+
+Data entered:
+- Label / ID
+
+
+
+<a name="CompareDataBaseInfo"></a>
+# Compare data base info
+
+Informations compared:
+- Table
+- Engine
+- Collation
+- Rows
+- Data size
+- Index size
+- Row format
+
+Data entered:
+- Source label / ID
+- Destination label / ID

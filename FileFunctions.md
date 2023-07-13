@@ -19,21 +19,6 @@ C:\myfolder\3CAB9728A1A1EF89C4E8FCDE8BFDD364.jpg
 
 
 
-<a name="ExtensionChange"></a>
-# Extension Change
-
-This tool is used for change files extensions.
-
-Data entered:
-- Folders (one or multiple)
-- Extension old (one without dot)
-- Extension new (one without dot)
-
-Rules:
-- No case sensitive
-
-
-
 <a name="ValidateCheckSum"></a>
 # Validate CheckSum
 
@@ -87,3 +72,37 @@ Rules:
 
 Config:
 - [AVE_WRITE_BUFFER_SIZE](Config#AVE_WRITE_BUFFER_SIZE) - write buffer size
+
+
+
+<a name="MoveFilesWithStructure"></a>
+# Move files with structure
+
+This tool is used for move files with folder structure
+
+Data entered:
+- Input: (one folder: different than output)
+- Output: (one folder: empty or not existing, different than input)
+- Extensions (Empty for all, separate with spaces for multiple)
+- Name filter (Empty for none, separate with spaces for multiple)
+
+Rules:
+- Preserve folders structure
+- If name filter used: move only files when name contain one of filter
+
+
+
+<a name="CopyFilesWithStructure"></a>
+# Copy files with structure
+
+This tool is used for copy files with folder structure
+
+Data entered:
+- Input: (one folder: different than output)
+- Output: (one folder: empty or not existing, different than input)
+- Extensions (Empty for all, separate with spaces for multiple)
+- Name filter (Empty for none, separate with spaces for multiple)
+
+Rules:
+- Preserve folders structure
+- If name filter used: move only files when name contain one of filter

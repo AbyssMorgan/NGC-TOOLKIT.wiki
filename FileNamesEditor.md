@@ -53,7 +53,7 @@ Rules:
 Config:
 - [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions
 - [AVE_HASH_TO_UPPER](Config#AVE_HASH_TO_UPPER) - save checksum in uppercase
-- [AVE_EXTENSIONS_VIDEO_FOLLOW](Config#AVE_EXTENSIONS_VIDEO) - rename related file names (exclude .srt is automatically renamed always due to different name)
+- [AVE_EXTENSIONS_VIDEO_FOLLOW](Config#AVE_EXTENSIONS_VIDEO) - rename related file names (.srt and .webp is automatically renamed always due to different name)
 - [AVE_THUMBNAIL_COLUMN](Config#AVE_THUMBNAIL_COLUMN) - thumbnail columns
 - [AVE_THUMBNAIL_ROWS](Config#AVE_THUMBNAIL_ROWS) - thumbnail rows
 - [AVE_THUMBNAIL_WIDTH](Config#AVE_THUMBNAIL_WIDTH) - thumbnail total width
@@ -159,7 +159,7 @@ Config:
 <a name="AddFileNamePrefixSuffix"></a>
 # Add file name prefix/suffix
 
-This tool is used for rename specific files extension and add name prefix or/and suffix
+This tool is used for add prefix or/and suffix into file name
 
 Data entered:
 - Folders (one or multiple)
@@ -176,7 +176,7 @@ Rules:
 <a name="RemoveKeywordsFromFileName"></a>
 # Remove keywords from file name
 
-This tool is used for rename specific files extension and add remove specific keywords
+This tool is used for remove specific keywords from file name
 
 Data entered:
 - Mode
@@ -206,3 +206,38 @@ Data entered:
 Rules:
 - No action after duplicate
 - Validate string offset per file name
+
+
+<a name="ReplaceKeywordsInFileName"></a>
+# Replace keywords in file name
+
+This tool is used for replace keywords string into replacement in file name
+
+Data entered:
+- Folders (one or multiple)
+- Extensions (Empty for all, separate with spaces for multiple)
+- Keywords file (text file contains replacement)
+
+Example keywords file:
+```
+"Alfa A1" "Beta B2"
+Delta Gamma
+```
+
+Rules:
+- Validate keywords file before start
+
+
+
+<a name="ExtensionChange"></a>
+# Extension change
+
+This tool is used for change files extensions.
+
+Data entered:
+- Folders (one or multiple)
+- Extension old (one without dot)
+- Extension new (one without dot)
+
+Rules:
+- No case sensitive
