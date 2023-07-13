@@ -20,7 +20,7 @@
   * 9  - [Remove keywords from file name](FileNamesEditor#RemoveKeywordsFromFileName)
   * 10 - [Insert string into file name](FileNamesEditor#InsertStringIntoFileName)
   * 11 - [Replace keywords in file name](FileNamesEditor#ReplaceKeywordsInFileName)
-  * 12 - [Extension change](FileFunctions#ExtensionChange)
+  * 12 - [Extension change](FileNamesEditor#ExtensionChange)
 * 1 - [File Functions](FileFunctions)
   * 0  - [Anti Duplicates](FileFunctions#AntiDuplicates)
   * 1  - [Validate CheckSum](FileFunctions#ValidateCheckSum)
@@ -89,3 +89,4 @@
   * 4  - Open program folder
   * 5  - Check for updates
   * 6  - Restore default settings
+  * 7  - Install .ave-php script support
