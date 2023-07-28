@@ -1,4 +1,4 @@
-<a name="ConfigureConnection"></a>
+<a id="ConfigureConnection"></a>
 # Configure connection
 
 This tool is used for configure MySQL connection.
@@ -23,7 +23,7 @@ Config:
 
 
 
-<a name="RemoveConnection"></a>
+<a id="RemoveConnection"></a>
 # Remove connection
 
 This tool is used for remove connection config.
@@ -33,21 +33,21 @@ Data entered:
 
 
 
-<a name="OpenConfigFolder"></a>
+<a id="OpenConfigFolder"></a>
 # Open config folder
 
 This tool is used for open config folder.
 
 
 
-<a name="ShowConnections"></a>
+<a id="ShowConnections"></a>
 # Show connections
 
 This tool is used for show connection list.
 
 
 
-<a name="MakeBackup"></a>
+<a id="MakeBackup"></a>
 # Make backup
 
 This tool is used for make full database backup.
@@ -66,7 +66,7 @@ Config:
 
 
 
-<a name="MakeClone"></a>
+<a id="MakeClone"></a>
 # Clone DB1 to DB2 \(overwrite\)
 
 This tool is used for clone database 1 into database 2.
@@ -87,7 +87,7 @@ Config:
 
 
 
-<a name="OpenBackupFolder"></a>
+<a id="OpenBackupFolder"></a>
 # Open backup folder
 
 This tool is used for open backup folder.
@@ -97,7 +97,7 @@ Data entered:
 
 
 
-<a name="MySQLConsole"></a>
+<a id="MySQLConsole"></a>
 # MySQL Console
 
 This tool is used for connect directly to database then use SQL queries.
@@ -111,7 +111,7 @@ Config:
 
 
 
-<a name="BackupSelectedTablesStructure"></a>
+<a id="BackupSelectedTablesStructure"></a>
 # Backup selected tables structure
 
 This tool is used for make backup for selected tables structure.
@@ -131,7 +131,7 @@ Config:
 
 
 
-<a name="BackupSelectedTablesData"></a>
+<a id="BackupSelectedTablesData"></a>
 # Backup selected tables data
 
 This tool is used for make backup for selected tables data.
@@ -152,7 +152,7 @@ Config:
 
 
 
-<a name="BackupSelectedViews"></a>
+<a id="BackupSelectedViews"></a>
 # Backup selected views
 
 This tool is used for make backup for selected views.
@@ -172,7 +172,7 @@ Config:
 
 
 
-<a name="BackupSelectedFunctions"></a>
+<a id="BackupSelectedFunctions"></a>
 # Backup selected functions
 
 This tool is used for make backup for selected functions.
@@ -192,7 +192,7 @@ Config:
 
 
 
-<a name="BackupSelectedProcedures"></a>
+<a id="BackupSelectedProcedures"></a>
 # Backup selected procedures
 
 This tool is used for make backup for selected procedures.
@@ -212,7 +212,7 @@ Config:
 
 
 
-<a name="BackupSelectedEvents"></a>
+<a id="BackupSelectedEvents"></a>
 # Backup selected events
 
 This tool is used for make backup for selected events.
@@ -232,7 +232,7 @@ Config:
 
 
 
-<a name="BackupSelectedTriggers"></a>
+<a id="BackupSelectedTriggers"></a>
 # Backup selected triggers
 
 This tool is used for make backup for selected triggers.
@@ -252,7 +252,7 @@ Config:
 
 
 
-<a name="FetchDataBaseInfo"></a>
+<a id="FetchDataBaseInfo"></a>
 # Fetch data base info
 
 This tool is used for export data base info into csv file.
@@ -273,7 +273,7 @@ Data entered:
 
 
 
-<a name="CompareDataBaseInfo"></a>
+<a id="CompareDataBaseInfo"></a>
 # Compare data base info
 
 Informations compared:

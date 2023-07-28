@@ -1,4 +1,4 @@
-remove<a name="ReplaceKeywordsInFiles"></a>
+<a id="ReplaceKeywordsInFiles"></a>
 # Replace keywords in files
 
 This tool is used for replace keywords string into replacement inside text files
@@ -20,7 +20,7 @@ Rules:
 
 
 
-<a name="RemoveKeywordsInFiles"></a>
+<a id="RemoveKeywordsInFiles"></a>
 # Remove keywords in files
 
 This tool is used for remove keywords string inside text files
@@ -43,7 +43,7 @@ Rules:
 
 
 
-<a name="RemoveDuplicateLinesInFile"></a>
+<a id="RemoveDuplicateLinesInFile"></a>
 # Remove duplicate lines in file
 
 This tool is used for remove duplicate lines inside text files
@@ -60,7 +60,7 @@ Rules:
 
 
 
-<a name="SplitFileByLinesCount"></a>
+<a id="SplitFileByLinesCount"></a>
 # Split file by lines count
 
 This tool is used for split text file by lines count
@@ -78,7 +78,7 @@ Rules:
 
 
 
-<a name="SplitFileBySize"></a>
+<a id="SplitFileBySize"></a>
 # Split file by size \(Binary\)
 
 This tool is used for split file by bytes
@@ -91,7 +91,7 @@ Rules:
 - Preserve original file
 - Generates files with the following names \<original_name\>_\<6_digit_part_id\>.\<extension\>
 
-<a name="ReverseFileLines"></a>
+<a id="ReverseFileLines"></a>
 # Reverse text file lines
 
 This tool is used for reverse text file lines

@@ -1,4 +1,4 @@
-<a name="AntiDuplicates"></a>
+<a id="AntiDuplicates"></a>
 # Anti Duplicates
 
 This tool is used for delete/rename duplicate files compared by checksum or name.
@@ -19,7 +19,7 @@ C:\myfolder\3CAB9728A1A1EF89C4E8FCDE8BFDD364.jpg
 
 
 
-<a name="ValidateCheckSum"></a>
+<a id="ValidateCheckSum"></a>
 # Validate CheckSum
 
 This tool is used for validate file checksum.
@@ -37,7 +37,7 @@ Related tools
 
 
 
-<a name="RandomFileGenerator"></a>
+<a id="RandomFileGenerator"></a>
 # Random File Generator
 
 This tool is used for generate random files.
@@ -58,7 +58,7 @@ Config:
 
 
 
-<a name="OverwriteFoldersContent"></a>
+<a id="OverwriteFoldersContent"></a>
 # Overwrite folders content
 
 This tool is used for overwrite all files in folders, without change file structure and size.
@@ -75,7 +75,7 @@ Config:
 
 
 
-<a name="MoveFilesWithStructure"></a>
+<a id="MoveFilesWithStructure"></a>
 # Move files with structure
 
 This tool is used for move files with folder structure
@@ -92,7 +92,7 @@ Rules:
 
 
 
-<a name="CopyFilesWithStructure"></a>
+<a id="CopyFilesWithStructure"></a>
 # Copy files with structure
 
 This tool is used for copy files with folder structure

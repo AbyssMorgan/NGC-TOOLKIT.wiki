@@ -1,4 +1,4 @@
-<a name="CheckSum"></a>
+<a id="CheckSum"></a>
 # Generate names: CheckSum
 
 This tool is used for rename any files into {prefix or no}{HASH}.{extension} format
@@ -18,7 +18,7 @@ Related tools:
 
 
 
-<a name="Number"></a>
+<a id="Number"></a>
 # Generate names: Number (Video/Images)
 
 This tool is used for rename video/images files into PREFIX_{number}_{number} format.
@@ -37,7 +37,7 @@ Config:
 
 
 
-<a name="VideoGenerator"></a>
+<a id="VideoGenerator"></a>
 # Generate video: CheckSum/Resolution/Thumbnail
 
 This tool is used for generate video CheckSum/Resolution/Thumbnail
@@ -60,7 +60,7 @@ Config:
 
 
 
-<a name="GenerateSeriesName"></a>
+<a id="GenerateSeriesName"></a>
 # Generate series name: S00E00 etc.
 
 This tool is used for escape file name to S00E00 formats
@@ -82,7 +82,7 @@ Config:
 
 
 
-<a name="EscapeFileNameWWW"></a>
+<a id="EscapeFileNameWWW"></a>
 # Escape file name (WWW)
 
 This tool is used for escape file name for WWW server
@@ -99,7 +99,7 @@ Notice:
 
 
 
-<a name="PrettyFileName"></a>
+<a id="PrettyFileName"></a>
 # Pretty file name
 
 This tool is used for make pretty file name.
@@ -115,7 +115,7 @@ Rules:
 
 
 
-<a name="RemoveYouTubeQualityTag"></a>
+<a id="RemoveYouTubeQualityTag"></a>
 # Remove YouTube quality tag
 
 This tool is used for remove Youtube quality tag from file name, example: (128kbit_AAC)
@@ -129,7 +129,7 @@ Config:
 
 
 
-<a name="SeriesEpisodeEditor"></a>
+<a id="SeriesEpisodeEditor"></a>
 # Series episode editor
 
 This tool is used for rename multiple series files and change season or reorder episodes
@@ -156,7 +156,7 @@ Config:
 
 
 
-<a name="AddFileNamePrefixSuffix"></a>
+<a id="AddFileNamePrefixSuffix"></a>
 # Add file name prefix/suffix
 
 This tool is used for add prefix or/and suffix into file name
@@ -173,7 +173,7 @@ Rules:
 
 
 
-<a name="RemoveKeywordsFromFileName"></a>
+<a id="RemoveKeywordsFromFileName"></a>
 # Remove keywords from file name
 
 This tool is used for remove specific keywords from file name
@@ -192,7 +192,7 @@ Rules:
 
 
 
-<a name="InsertStringIntoFileName"></a>
+<a id="InsertStringIntoFileName"></a>
 # Insert string into file name
 
 This tool is used for insert string into file name
@@ -208,7 +208,7 @@ Rules:
 - Validate string offset per file name
 
 
-<a name="ReplaceKeywordsInFileName"></a>
+<a id="ReplaceKeywordsInFileName"></a>
 # Replace keywords in file name
 
 This tool is used for replace keywords string into replacement in file name
@@ -229,7 +229,7 @@ Rules:
 
 
 
-<a name="ExtensionChange"></a>
+<a id="ExtensionChange"></a>
 # Extension change
 
 This tool is used for change files extensions.

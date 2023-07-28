@@ -1,4 +1,4 @@
-<a name="MergeVideoAudio"></a>
+<a id="MergeVideoAudio"></a>
 # Merge: Video + Audio
 
 This tool is used for merge video channel from one folder and audio from second folder.
@@ -16,7 +16,7 @@ Support:
 
 
 
-<a name="MediaTools"></a>
+<a id="MediaTools"></a>
 # Merge: Video + SRT
 
 This tool is used for merge video and subtitles in .srt format.
@@ -36,7 +36,7 @@ Config:
 
 
 
-<a name="AvatarGenerator"></a>
+<a id="AvatarGenerator"></a>
 # Avatar Generator
 
 This tool is used for generate avatars from images.
@@ -55,7 +55,7 @@ Config:
 
 
 
-<a name="VideoFetchMediaInfo"></a>
+<a id="VideoFetchMediaInfo"></a>
 # Video: Fetch media info
 
 This tools is used for get media info and write into csv format file
@@ -73,7 +73,7 @@ Config:
 
 
 
-<a name="ImageConverter"></a>
+<a id="ImageConverter"></a>
 # Image converter
 
 This tool is used for convert images.

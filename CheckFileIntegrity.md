@@ -4,7 +4,7 @@ First steps:
 - Create pattern
 - Generate guard
 
-<a name="CreatePattern"></a>
+<a id="CreatePattern"></a>
 # Create pattern
 
 This tool make pattern for check file integrity.
@@ -18,7 +18,7 @@ Data entered:
 
 
 
-<a name="GuardGenerate"></a>
+<a id="GuardGenerate"></a>
 # Generate guard
 
 This tool make database for check file integrity.
@@ -31,7 +31,7 @@ Rules:
 
 
 
-<a name="CheckIntegrity"></a>
+<a id="CheckIntegrity"></a>
 # Check integrity
 
 This tool check files integrity and print log with informations.
@@ -47,7 +47,7 @@ Config:
 
 
 
-<a name="GetFilesTree"></a>
+<a id="GetFilesTree"></a>
 # Get files tree
 
 This tool print all information contained inside .ave-guard file and write this to data file.
@@ -60,7 +60,7 @@ Rules:
 
 
 
-<a name="UpdateRemoveMissing"></a>
+<a id="UpdateRemoveMissing"></a>
 # Update guard: Remove missing files
 
 This tool update .ave-guard and remove missing files from database.
@@ -73,7 +73,7 @@ Rules:
 
 
 
-<a name="UpdateAddUnknown"></a>
+<a id="UpdateAddUnknown"></a>
 # Update guard: Add unknown files
 
 This tool update .ave-guard and unknown files from database.
@@ -86,7 +86,7 @@ Rules:
 
 
 
-<a name="UpdateChanged"></a>
+<a id="UpdateChanged"></a>
 # Update guard: Update changed files
 
 This tool update .ave-guard and update checksum for changed files.
@@ -99,7 +99,7 @@ Rules:
 
 
 
-<a name="UpdateMissingAndUnknown"></a>
+<a id="UpdateMissingAndUnknown"></a>
 # Update guard: Update missing + unknown
 
 This tool update .ave-guard and add unknown and remove missing files from database.
