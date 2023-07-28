@@ -1,4 +1,4 @@
-<a name="SortDate"></a>
+<a id="SortDate"></a>
 # Sort Files: Date
 
 This tool is used for sort files by modification date.
@@ -13,7 +13,7 @@ Rules:
 
 
 
-<a name="SortExtension"></a>
+<a id="SortExtension"></a>
 # Sort Files: Extension
 
 This tool is used for sort files by extension.
@@ -26,7 +26,7 @@ Rules:
 
 
 
-<a name="SortGifAnimated"></a>
+<a id="SortGifAnimated"></a>
 # Sort Gif: Animated
 
 This tool is used for split .gif with animation and without animation
@@ -39,7 +39,7 @@ Rules:
 
 
 
-<a name="SortMediaQuality"></a>
+<a id="SortMediaQuality"></a>
 # Sort Media: Quality
 
 This tool is used for sort video/images by resolution / quality.
@@ -60,7 +60,7 @@ Config:
 
 
 
-<a name="SortImagesColor"></a>
+<a id="SortImagesColor"></a>
 # Sort Images: Colors count
 
 This tool is used for sort images by color count.
@@ -76,7 +76,7 @@ Config:
 
 
 
-<a name="SortVideosAutoDetectSeriesName"></a>
+<a id="SortVideosAutoDetectSeriesName"></a>
 # Sort Videos: Auto detect series name
 
 This tool is used for sort series files by detect name prefix before S00E00 tag
@@ -92,7 +92,7 @@ Config:
 
 
 
-<a name="SortMediaDuration"></a>
+<a id="SortMediaDuration"></a>
 # Sort Media: Duration
 
 This tool is used for sort video/audio by duration.
