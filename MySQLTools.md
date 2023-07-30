@@ -4,7 +4,7 @@
 This tool is used for configure MySQL connection.
 
 Data entered:
-- Label: A short phrase identifying the database in subsequent steps
+- Label: A short phrase identifying the connection in other sub tools
 - Output: Destination folder where save backup (label will be added automatically)
 - DB Host
 - DB Port
@@ -18,8 +18,8 @@ Data entered:
 
 Config:
 - Every mysql connection config is stored into "%LOCALAPPDATA%/AVE/MySQL/{label}.ini"
-- [MySQL Config File](MySQLConfigFile)
-- [MySQL Curl Callback](MySQLCurlCallback)
+* [MySQL Tools Config File](MySQLToolsConfigFile)
+* [MySQL Tools Curl Callback](MySQLToolsCurlCallback)
 
 
 
@@ -61,8 +61,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
 
 
 
@@ -76,14 +76,10 @@ Data entered:
 - Toggle website into maintenance (only if curl callback is configured)
 - Lock tables during clone (Y/N)
 - Destination label / ID
-- Try call SET GLOBAL \`max_allowed_packet\` = '?'; (Y/N)
 
 Rules:
 - Every tables compared by name will be overwritten on destination by source.
 - If export fail, then table will be skipped
-
-Config:
-- [AVE_BACKUP_MAX_ALLOWED_PACKET](Config#AVE_BACKUP_MAX_ALLOWED_PACKET) - value for SET GLOBAL \`max_allowed_packet\` = ?;
 
 
 
@@ -107,7 +103,7 @@ Data entered:
 - MySQL: query or internal command (\@exit / \@close / \@open)
 
 Config:
-- [AVE_DATA_FOLDER](https://github.com/AbyssMorgan/AVE-PHP/wiki/config#AVE_DATA_FOLDER) - output data folder
+- [AVE_DATA_FOLDER](Config#user-content-ave_data_folder) - output data folder
 
 
 
@@ -126,8 +122,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
 
 
 
@@ -147,8 +143,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
 
 
 
@@ -167,8 +163,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
 
 
 
@@ -187,8 +183,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
 
 
 
@@ -207,8 +203,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
 
 
 
@@ -227,8 +223,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
 
 
 
@@ -247,8 +243,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#AVE_BACKUP_COMPRESS_LEVEL) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#AVE_BACKUP_COMPRESS_TYPE) - backup compress type
+- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
+- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
 
 
 
@@ -271,6 +267,9 @@ Informations exported:
 Data entered:
 - Label / ID
 
+Rules:
+- Analyze table before fetch informations
+
 
 
 <a id="CompareDataBaseInfo"></a>
@@ -288,3 +287,6 @@ Informations compared:
 Data entered:
 - Source label / ID
 - Destination label / ID
+
+Rules:
+- Analyze table before fetch informations

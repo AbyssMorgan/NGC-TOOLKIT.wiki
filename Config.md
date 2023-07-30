@@ -67,13 +67,6 @@ For locate configuration file, run AVE-PHP and select tool H.1, then edit config
 		<td>-</td>
 	</tr>
 	<tr>
-		<td><a name="AVE_FILE_COUNT_FORMAT"></a>AVE_FILE_COUNT_FORMAT</td>
-		<td>Enum</td>
-		<td>ARGUMENTS</td>
-		<td>ARGUMENTS / CSV</td>
-		<td>-</td>
-	</tr>
-	<tr>
 		<td><a id="AVE_HASH_TO_UPPER"></a>AVE_HASH_TO_UPPER</td>
 		<td>Bool</td>
 		<td>true</td>
@@ -116,25 +109,11 @@ For locate configuration file, run AVE-PHP and select tool H.1, then edit config
 		<td>-</td>
 	</tr>
 	<tr>
-		<td><a id="AVE_QUALITY_SUFFIX_HORIZONTAL"></a>AVE_QUALITY_SUFFIX_HORIZONTAL</td>
+		<td><a id="AVE_QUALITY_SUFFIX"></a>AVE_QUALITY_SUFFIX</td>
 		<td>String</td>
 		<td>p</td>
 		<td>-</td>
-		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/FileNamesEditor#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
-	</tr>
-	<tr>
-		<td><a id="AVE_QUALITY_SUFFIX_SQUARE"></a>AVE_QUALITY_SUFFIX_SQUARE</td>
-		<td>String</td>
-		<td>p</td>
-		<td>-</td>
-		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/FileNamesEditor#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
-	</tr>
-	<tr>
-		<td><a id="AVE_QUALITY_SUFFIX_VERTICAL"></a>AVE_QUALITY_SUFFIX_VERTICAL</td>
-		<td>String</td>
-		<td>p</td>
-		<td>-</td>
-		<td>Suffix added to folder name when use <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/FileNamesEditor#VideoGenerator">Generate video: CheckSum/Orientation/Thumbnail</a></td>
+		<td>Suffix added to quality</td>
 	</tr>
 	<tr>
 		<td><a id="AVE_THUMBNAIL_COLUMN"></a>AVE_THUMBNAIL_COLUMN</td>
@@ -226,13 +205,6 @@ For locate configuration file, run AVE-PHP and select tool H.1, then edit config
 		<td>7z</td>
 		<td>7z / zip / bzip2 / gzip / tar / wim / xz</td>
 		<td>Compression type</td>
-	</tr>
-	<tr>
-		<td><a id="AVE_BACKUP_MAX_ALLOWED_PACKET"></a>AVE_BACKUP_MAX_ALLOWED_PACKET</td>
-		<td>Integer</td>
-		<td>536870912</td>
-		<td>Bytes</td>
-		<td>Value for SET GLOBAL `max_allowed_packet`</td>
 	</tr>
 	<tr>
 		<td><a id="AVE_OPEN_LOG_EVENT"></a>AVE_OPEN_LOG_EVENT</td>

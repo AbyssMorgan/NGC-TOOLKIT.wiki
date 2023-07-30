@@ -32,7 +32,7 @@ Support:
 - Every mkvmerge supported formats
 
 Config:
-- [AVE_SUBTITLES_LANGUAGE](Config#AVE_SUBTITLES_LANGUAGE) - subtitles language code
+- [AVE_SUBTITLES_LANGUAGE](Config#user-content-ave_subtitles_language) - subtitles language code
 
 
 
@@ -50,8 +50,8 @@ Rules:
 - This tool copy full directory structure
 
 Config:
-- [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned image extensions
-- [AVE_AVATAR_GENERATOR_VARIANTS](Config#AVE_AVATAR_GENERATOR_VARIANTS) - distance variants
+- [AVE_EXTENSIONS_PHOTO](Config#user-content-ave_extensions_photo) - scanned image extensions
+- [AVE_AVATAR_GENERATOR_VARIANTS](Config#user-content-ave_avatar_generator_variants) - distance variants
 
 
 
@@ -62,14 +62,16 @@ This tools is used for get media info and write into csv format file
 
 Data entered:
 - Input: (one folder)
+- Generate checksum if .md5 file not found
+
+Rules:
+- .csv file is saved into input folder as "AveMediaInfo.csv"
+- Cache is saved into input folder as "AveMediaInfo.csv"
 
 Config:
-- [AVE_EXTENSIONS_VIDEO](Config#AVE_EXTENSIONS_VIDEO) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
-- [AVE_CSV_SEPARATOR](Config#AVE_CSV_SEPARATOR) - csv separator
-- [AVE_QUALITY_SUFFIX_HORIZONTAL](Config#AVE_QUALITY_SUFFIX_HORIZONTAL) - quality suffix
-- [AVE_QUALITY_SUFFIX_VERTICAL](Config#AVE_QUALITY_SUFFIX_VERTICAL) - quality suffix
-- [AVE_QUALITY_SUFFIX_SQUARE](Config#AVE_QUALITY_SUFFIX_SQUARE) - quality suffix
-- [AVE_DATA_FOLDER](https://github.com/AbyssMorgan/AVE-PHP/wiki/config#AVE_DATA_FOLDER) - output data folder
+- [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
+- [AVE_CSV_SEPARATOR](Config#user-content-ave_csv_separator) - csv separator
+- [AVE_QUALITY_SUFFIX](Config#user-content-ave_quality_suffix) - quality suffix
 
 
 
@@ -88,4 +90,4 @@ Rules:
 - This tool will inform you when input folder contains unsupported files
 
 Config:
-- [AVE_EXTENSIONS_PHOTO](Config#AVE_EXTENSIONS_PHOTO) - scanned image extensions
+- [AVE_EXTENSIONS_PHOTO](Config#user-content-ave_extensions_photo) - scanned image extensions

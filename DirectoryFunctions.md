@@ -24,12 +24,12 @@ Data entered:
 This tool is used for count files in every directory and subdirectories.
 
 Data entered:
-- Extensions (empty for all or many separated by a space)
+- Extensions (Empty for all, separate with spaces for multiple)
 - Folders (one or multiple)
 
 Config:
-- [AVE_FILE_COUNT_FORMAT](Config#AVE_FILE_COUNT_FORMAT) - output file format
-- [AVE_DATA_FOLDER](https://github.com/AbyssMorgan/AVE-PHP/wiki/config#AVE_DATA_FOLDER) - output data folder
+- [AVE_CSV_SEPARATOR](Config#user-content-ave_csv_separator) - csv separator
+- [AVE_DATA_FOLDER](Config#user-content-ave_data_folder) - output data folder
 
 Example results:
 ```

@@ -5,6 +5,7 @@
 #### Additional configuration
 * [MySQL Tools Config File](MySQLToolsConfigFile)
 * [MySQL Tools Curl Callback](MySQLToolsCurlCallback)
+* [FTP Tools Config File](FTPToolsConfigFile)
 
 #### - Tools:
 * 0 - [File Names Editor](FileNamesEditor)
@@ -36,6 +37,8 @@
   * 4  - [Sort Images: Colors count](MediaSorter#user-content-sortimagescolor)
   * 5  - [Sort Videos: Auto detect series name](MediaSorter#user-content-sortvideosautodetectseriesname)
   * 6  - [Sort Media: Duration](MediaSorter#user-content-sortmediaduration)
+  * 7  - [Sort Files: Size](MediaSorter#user-content-sortfilessize)
+  * 8  - [Sort Folders: Items quantity \(First parent\)](MediaSorter#user-content-sortfoldersquantity)
 * 3 - [Directory Functions](DirectoryFunctions)
   * 0  - [Delete empty folders](DirectoryFunctions#user-content-deleteemptyfolders)
   * 1  - [Force load icon \(desktop.ini\)](DirectoryFunctions#user-content-forceloadicon)
@@ -81,6 +84,18 @@
   * 3  - [Split file by lines count](FileEditor#user-content-splitfilebylinescount)
   * 4  - [Split file by size \(Binary\)](FileEditor#user-content-splitfilebysize)
   * 5  - [Reverse text file lines](FileEditor#user-content-reversefilelines)
+* 8 - [FTP Tools](FTPTools)
+  * 0  - [Configure connection](FTPTools#user-content-configureconnection)
+  * 1  - [Remove connection](FTPTools#user-content-removeconnection)
+  * 2  - [Open config folder](FTPTools#user-content-openconfigfolder)
+  * 3  - [Show connections](FTPTools#user-content-showconnections)
+  * 4  - [Get file list](FTPTools#user-content-getfilelist)
+  * 5  - [Download files](FTPTools#user-content-downloadfiles)
+  * 6  - [Upload files](FTPTools#user-content-uploadfiles)
+  * 7  - [Delete files](FTPTools#user-content-deletefiles)
+  * 8  - [Delete empty folders](FTPTools#user-content-deleteemptyfolders)
+  * 9  - [Delete structure \(folders and files\)](FTPTools#user-content-deletestructure)
+  * 10 - [Copy files from FTP to FTP](FTPTools#user-content-copyfilesfromftptoftp)
 * H - Help
   * 0  - Show documentation
   * 1  - Open config folder

@@ -8,7 +8,9 @@ Data entered:
 - Folders (one or multiple or .idx files)
 
 Rules:
-- If config [AVE_LOAD_IDX_CHECKSUM](Config#AVE_LOAD_IDX_CHECKSUM) is set to true then files with the .idx extension passed to the folders parameter or located in folders will be loaded checksum / file lists.
+- If config [AVE_LOAD_IDX_CHECKSUM](Config#user-content-ave_load_idx_checksum) is set to true then files with the .idx extension passed to the folders parameter or located in folders will be loaded checksum / file lists.
+- Ignore all extensions set in [AVE_IGNORE_VALIDATE_EXTENSIONS](Config#user-content-ave_ignore_validate_extensions)
+- Ignore all file names set in [AVE_IGNORE_VALIDATE_FILES](Config#user-content-ave_ignore_validate_files)
 
 IDX example:
 ```
@@ -29,8 +31,8 @@ Data entered:
 - Folders (one or multiple)
 
 Rules:
-- Ignore all extensions set in [AVE_IGNORE_VALIDATE_EXTENSIONS](Config#AVE_IGNORE_VALIDATE_EXTENSIONS)
-- Ignore all file names set in [AVE_IGNORE_VALIDATE_FILES](Config#AVE_IGNORE_VALIDATE_FILES)
+- Ignore all extensions set in [AVE_IGNORE_VALIDATE_EXTENSIONS](Config#user-content-ave_ignore_validate_extensions)
+- Ignore all file names set in [AVE_IGNORE_VALIDATE_FILES](Config#user-content-ave_ignore_validate_files)
 
 Related tools
 - [Generate names: CheckSum](FileNamesEditor#CheckSum)
@@ -54,7 +56,7 @@ Rules:
 - File names will be always in following format "AVE-RANDOM-<32 bytes>.tmp"
 
 Config:
-- [AVE_WRITE_BUFFER_SIZE](Config#AVE_WRITE_BUFFER_SIZE) - write buffer size
+- [AVE_WRITE_BUFFER_SIZE](Config#user-content-ave_write_buffer_size) - write buffer size
 
 
 
@@ -71,7 +73,7 @@ Rules:
 - Preserve file size
 
 Config:
-- [AVE_WRITE_BUFFER_SIZE](Config#AVE_WRITE_BUFFER_SIZE) - write buffer size
+- [AVE_WRITE_BUFFER_SIZE](Config#user-content-ave_write_buffer_size) - write buffer size
 
 
 

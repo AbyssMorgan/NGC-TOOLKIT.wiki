@@ -1,6 +1,6 @@
 # MySQL Tools Config File
 
-For locate configuration file, run AVE-PHP and select tool 6.2, then edit \<label\>.ini
+For locate configuration file, run AVE-PHP and select tool 6 2, then edit \<label\>.ini
 
 <table>
 	<tr>
@@ -92,7 +92,7 @@ For locate configuration file, run AVE-PHP and select tool 6.2, then edit \<labe
 		<td>String / Null</td>
 		<td>null</td>
 		<td>-</td>
-		<td>Specify www url than be called when perform backup <a href="https://github.com/AbyssMorgan/AVE-PHP/wiki/MySQLToolsCurlCallback">more information</a></td>
+		<td>Specify www url than be called when perform backup <a href="MySQLToolsCurlCallback">more information</a></td>
 	</tr>
 	<tr>
 		<td><a id="BACKUP_QUERY_LIMIT"></a>BACKUP_QUERY_LIMIT</td>
