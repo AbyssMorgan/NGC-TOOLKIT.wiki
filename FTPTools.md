@@ -35,7 +35,7 @@ This tool is used for open config folder.
 
 
 <a id="showconnections"></a>
-# AShow connections
+# Show connections
 
 This tool is used for show connection list.
 
