@@ -234,4 +234,32 @@ For locate configuration file, run AVE-PHP and select tool H.1, then edit config
 		<td>Integer + unit: B, KB, MB, GB, TB, PB, EB, ZB, YB</td>
 		<td>Determine how much bytes will be buffered before write into file</td>
 	</tr>
+	<tr>
+		<td><a id="AVE_COMPRESS_LEVEL_WEBP"></a>AVE_COMPRESS_LEVEL_WEBP</td>
+		<td>Integer</td>
+		<td>90</td>
+		<td>-</td>
+		<td>Determine compress quality</td>
+	</tr>
+	<tr>
+		<td><a id="AVE_COMPRESS_LEVEL_PNG"></a>AVE_COMPRESS_LEVEL_PNG</td>
+		<td>Integer</td>
+		<td>100</td>
+		<td>-</td>
+		<td>Determine compress quality</td>
+	</tr>
+	<tr>
+		<td><a id="AVE_COMPRESS_LEVEL_JPEG"></a>AVE_COMPRESS_LEVEL_JPEG</td>
+		<td>Integer</td>
+		<td>90</td>
+		<td>-</td>
+		<td>Determine compress quality</td>
+	</tr>
+	<tr>
+		<td><a id="AVE_COMPRESS_LEVEL_GIF"></a>AVE_COMPRESS_LEVEL_GIF</td>
+		<td>Integer</td>
+		<td>100</td>
+		<td>-</td>
+		<td>Determine compress quality</td>
+	</tr>
 </table>

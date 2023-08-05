@@ -91,3 +91,7 @@ Rules:
 
 Config:
 - [AVE_EXTENSIONS_PHOTO](Config#user-content-ave_extensions_photo) - scanned image extensions
+- [AVE_COMPRESS_LEVEL_WEBP](Config#user-content-ave_compress_level_webp)
+- [AVE_COMPRESS_LEVEL_PNG](Config#user-content-ave_compress_level_png)
+- [AVE_COMPRESS_LEVEL_JPEG](Config#user-content-ave_compress_level_jpeg)
+- [AVE_COMPRESS_LEVEL_GIF](Config#user-content-ave_compress_level_gif)
