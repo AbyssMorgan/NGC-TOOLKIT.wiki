@@ -12,7 +12,7 @@ Data entered:
 - FTP Pass
 
 Config:
-- Every mysql connection config is stored into "%LOCALAPPDATA%/AVE/FTP/{label}.ini"
+- Every mysql connection config is stored into "%LOCALAPPDATA%/AVE-AVE/FTP/{label}.ini"
 - [FTP Tools Config File](FTPToolsConfigFile)
 
 

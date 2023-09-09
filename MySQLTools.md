@@ -17,7 +17,7 @@ Data entered:
 - Lock tables during background backup (Y/N)
 
 Config:
-- Every mysql connection config is stored into "%LOCALAPPDATA%/AVE/MySQL/{label}.ini"
+- Every mysql connection config is stored into "%LOCALAPPDATA%/AVE-PHP/MySQL/{label}.ini"
 * [MySQL Tools Config File](MySQLToolsConfigFile)
 * [MySQL Tools Curl Callback](MySQLToolsCurlCallback)
 
