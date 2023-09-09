@@ -303,7 +303,6 @@ For locate configuration file, run AVE-PHP and select tool "H 1", then edit conf
 	<tr>
 		<td><a id="AVE_OPEN_FILE_BINARY"></a>AVE_OPEN_FILE_BINARY</td>
 		<td>String</td>
-		<td>null</td>
 		<td>xdg-open | nautilus | dolphin</td>
 		<td>-</td>
 		<td>Determine GUI program for open files</td>
