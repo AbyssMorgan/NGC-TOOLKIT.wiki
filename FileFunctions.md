@@ -108,3 +108,21 @@ Data entered:
 Rules:
 - Preserve folders structure
 - If name filter used: move only files when name contain one of filter
+
+
+
+<a id="CloneFilesWithStructure"></a>
+# Clone files with structure
+
+This tool is used for sync files with folder structure. 
+
+Data entered:
+- Checksum algorithm
+- Input: (one folder: different than output)
+- Output: (one folder: empty or not existing, different than input)
+
+Rules:
+- Preserve folders structure
+- Comparing files by checksum
+- Can delete files/folders on output
+- Can read checksum from {file_name}.{file_extension}.{checksum} file

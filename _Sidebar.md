@@ -29,6 +29,7 @@
   * 3  - [Overwrite folders content](FileFunctions#user-content-overwritefolderscontent)
   * 4  - [Move files with structure](FileFunctions#user-content-movefileswithstructure)
   * 5  - [Copy files with structure](FileFunctions#user-content-copyfileswithstructure)
+  * 6  - [Clone files with structure](FileFunctions#user-content-clonefileswithstructure)
 * 2 - [Media Sorter](MediaSorter)
   * 0  - [Sort Files: Date](MediaSorter#user-content-sortdate)
   * 1  - [Sort Files: Extension](MediaSorter#user-content-sortextension)
@@ -96,6 +97,7 @@
   * 8  - [Delete empty folders](FTPTools#user-content-deleteemptyfolders)
   * 9  - [Delete structure \(folders and files\)](FTPTools#user-content-deletestructure)
   * 10 - [Copy files from FTP to FTP](FTPTools#user-content-copyfilesfromftptoftp)
+  * 11 - [Import FileZilla XML](FTPTools#user-content-importfilezillaxml)
 * H - Help
   * 0  - Show documentation
   * 1  - Open config folder

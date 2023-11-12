@@ -153,3 +153,17 @@ Data entered:
 Rules:
 - If name filter used: copy only files when name contain one of filter
 - The copied file is downloaded to the RAM memory
+
+
+
+<a id="importfilezillaxml"></a>
+# Import FileZilla XML
+
+This tool is used for import XML file from FileZilla export
+
+Data entered:
+- XML file (Valid FileZilla xml file containing one or multiple servers data)
+
+Rules:
+- Skip server data if some properties not found
+- Generate label from server name
