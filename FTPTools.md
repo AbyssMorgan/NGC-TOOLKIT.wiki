@@ -55,7 +55,7 @@ Data entered:
 - Simplified list (Y/N) (Simplified list contains only file path, normal list contain: path, file directory, file name, modification date, size, unix permissions)
 
 Rules:
-- If name filter used: print only files when name contain one of filter
+- If name filter used: operate only files when name contain one of filter
 - .csv file is saved into output folder as "FtpList \<datetime\>.csv"
 
 Config:
@@ -76,7 +76,7 @@ Data entered:
 - Output (One output local folder)
 
 Rules:
-- If name filter used: download only files when name contain one of filter
+- If name filter used: operate only files when name contain one of filter
 
 
 
@@ -93,7 +93,7 @@ Data entered:
 - FTP folder (One output ftp folder)
 
 Rules:
-- If name filter used: upload only files when name contain one of filter
+- If name filter used: operate only files when name contain one of filter
 
 
 
@@ -109,7 +109,7 @@ Data entered:
 - Name filter (Empty for none, separate with spaces for multiple)
 
 Rules:
-- If name filter used: delete only files when name contain one of filter
+- If name filter used: operate only files when name contain one of filter
 - Empty folders will not be deleted
 
 
@@ -151,7 +151,7 @@ Data entered:
 - Create empty folders (Y/N) (If used, then first step is clone full folder structure)
 
 Rules:
-- If name filter used: copy only files when name contain one of filter
+- If name filter used: operate only files when name contain one of filter
 - The copied file is downloaded to the RAM memory
 
 

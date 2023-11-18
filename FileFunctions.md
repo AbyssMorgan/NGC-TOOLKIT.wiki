@@ -90,7 +90,7 @@ Data entered:
 
 Rules:
 - Preserve folders structure
-- If name filter used: move only files when name contain one of filter
+- If name filter used: operate only files when name contain one of filter
 
 
 
@@ -107,7 +107,7 @@ Data entered:
 
 Rules:
 - Preserve folders structure
-- If name filter used: move only files when name contain one of filter
+- If name filter used: operate only files when name contain one of filter
 
 
 

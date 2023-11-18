@@ -24,8 +24,8 @@ Data entered:
 This tool is used for count files in every directory and subdirectories.
 
 Data entered:
-- Extensions (Empty for all, separate with spaces for multiple)
 - Folders (one or multiple)
+- Extensions (Empty for all, separate with spaces for multiple)
 
 Config:
 - [AVE_CSV_SEPARATOR](Config#user-content-ave_csv_separator) - csv separator

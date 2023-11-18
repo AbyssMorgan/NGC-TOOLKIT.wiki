@@ -85,6 +85,7 @@
   * 3  - [Split file by lines count](FileEditor#user-content-splitfilebylinescount)
   * 4  - [Split file by size \(Binary\)](FileEditor#user-content-splitfilebysize)
   * 5  - [Reverse text file lines](FileEditor#user-content-reversefilelines)
+  * 6  - [Pretty file content](FileEditor#user-content-prettyfilecontent)
 * 8 - [FTP Tools](FTPTools)
   * 0  - [Configure connection](FTPTools#user-content-configureconnection)
   * 1  - [Remove connection](FTPTools#user-content-removeconnection)

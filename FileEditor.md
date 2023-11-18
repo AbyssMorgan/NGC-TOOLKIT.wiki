@@ -104,3 +104,21 @@ Rules:
 - Preserve UTF-8 BOM
 - Preserve first detected EOL
 - Overwrite original file
+
+
+
+<a id="prettyfilecontent"></a>
+# Pretty file content
+
+This tool is equivalent to [Pretty file name](FileNamesEditor#user-content-prettyfilename), except that it operates on the content of the file
+
+Data entered:
+- Flags (type in one line, default BC)
+- Folders (one or multiple)
+- Extensions (Empty for all, separate with spaces for multiple)
+- Name filter (Empty for none, separate with spaces for multiple)
+
+Rules:
+- Basic replacement: (Replace _ and . and nbsp into space and replace unicode equivalents)
+- Basic remove: (Remove special characters: ; @ # ~ ! $ % ^ & and unicode equivalents)
+- If name filter used: operate only files when name contain one of filter

@@ -109,13 +109,16 @@ Notice:
 This tool is used for make pretty file name.
 
 Data entered:
-- Folders (one or multiple)
 - Flags (type in one line, default BC)
+- Folders (one or multiple)
+- Extensions (Empty for all, separate with spaces for multiple)
+- Name filter (Empty for none, separate with spaces for multiple)
 
 Rules:
 - Basic replacement: (Replace _ and . and nbsp into space and replace unicode equivalents)
 - Basic remove: (Remove special characters: ; @ # ~ ! $ % ^ & and unicode equivalents)
 - Double spaces reduce
+- If name filter used: operate only files when name contain one of filter
 
 
 
