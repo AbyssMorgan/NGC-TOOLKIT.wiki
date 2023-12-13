@@ -56,6 +56,7 @@ Rules:
 
 Config:
 - [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions
+- [AVE_EXTENSIONS_AUDIO](Config#user-content-ave_extensions_audio) - scanned audio extensions
 - [AVE_HASH_TO_UPPER](Config#user-content-ave_hash_to_upper) - save checksum in uppercase
 - [AVE_EXTENSIONS_VIDEO_FOLLOW](Config#user-content-ave_extensions_video) - rename related file names (.srt and .webp is automatically renamed always due to different name)
 - [AVE_THUMBNAIL_COLUMN](Config#user-content-ave_thumbnail_column) - thumbnail columns
