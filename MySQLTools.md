@@ -8,7 +8,7 @@ Data entered:
 - Output: Destination folder where save backup (label will be added automatically)
 - DB Host
 - DB Port
-- DB Name
+- DB Name (Type * for none)
 - DB User
 - DB Pass
 - Backup structure (Y/N)
@@ -17,7 +17,7 @@ Data entered:
 - Lock tables during background backup (Y/N)
 
 Config:
-- Every mysql connection config is stored into "%LOCALAPPDATA%/AVE-PHP/MySQL/{label}.ini"
+- Every mysql connection config is stored into "%LOCALAPPDATA%\\AVE-PHP\\MySQL\\{label}.ini"
 * [MySQL Tools Config File](MySQLToolsConfigFile)
 * [MySQL Tools Curl Callback](MySQLToolsCurlCallback)
 
