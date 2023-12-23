@@ -99,6 +99,9 @@
   * 9  - [Delete structure \(folders and files\)](FTPTools#user-content-deletestructure)
   * 10 - [Copy files from FTP to FTP](FTPTools#user-content-copyfilesfromftptoftp)
   * 11 - [Import FileZilla XML](FTPTools#user-content-importfilezillaxml)
+* 9 - [ADM File Converter](ADMFileConverter)
+  * 0 - [Ini converter \(INI <=> GZ-INI\)](ADMFileConverter#user-content-iniconverter)
+  * 1 - [ADM Journal converter \(ADM-JOURNAL => Text\)](ADMFileConverter#user-content-admjournalconverter)
 * H - Help
   * 0  - Show documentation
   * 1  - Open config folder

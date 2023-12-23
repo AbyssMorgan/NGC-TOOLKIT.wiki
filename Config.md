@@ -268,6 +268,13 @@ For locate configuration file, run AVE-PHP and select tool "H 1", then edit conf
 		<td>Folder for generated data</td>
 	</tr>
 	<tr>
+		<td><a id="AVE_BUFFER_FOLDER"></a>AVE_BUFFER_FOLDER</td>
+		<td>String</td>
+		<td>%LOCALAPPDATA%\AVE\Buffer</td>
+		<td>-</td>
+		<td>Default folder for save (AppBuffer)[https://github.com/AbyssMorgan/AVE-PHP/blob/master/includes/services/AppBuffer.php]</td>
+	</tr>
+	<tr>
 		<td><a id="AVE_COLOR"></a>AVE_COLOR</td>
 		<td>String</td>
 		<td>9F</td>
@@ -299,6 +306,13 @@ For locate configuration file, run AVE-PHP and select tool "H 1", then edit conf
 		<td>/etc/AVE-PHP/Data</td>
 		<td>-</td>
 		<td>Folder for generated data</td>
+	</tr>
+	<tr>
+		<td><a id="AVE_BUFFER_FOLDER"></a>AVE_BUFFER_FOLDER</td>
+		<td>String</td>
+		<td>/etc/AVE-PHP/Buffer</td>
+		<td>-</td>
+		<td>Default folder for save (AppBuffer)[https://github.com/AbyssMorgan/AVE-PHP/blob/master/includes/services/AppBuffer.php]</td>
 	</tr>
 	<tr>
 		<td><a id="AVE_OPEN_FILE_BINARY"></a>AVE_OPEN_FILE_BINARY</td>
