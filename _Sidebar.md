@@ -1,4 +1,5 @@
 #### Informations:
+* [How to install](HowToInstall)
 * [Basic navigation](Basic-Navigation)
 * [Config](Config)
 
