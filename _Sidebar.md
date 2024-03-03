@@ -52,6 +52,7 @@
   * 2  - [Avatar generator](MediaTools#user-content-avatargenerator)
   * 3  - [Video: Fetch media info](MediaTools#user-content-videofetchmediainfo)
   * 4  - [Image converter](MediaTools#user-content-imageconverter)
+  * 5  - [Ident mime type: Images](MediaTools#user-content-identmimetypeimages)
 * 5 - [Check File Integrity](CheckFileIntegrity)
   * 0  - [Create pattern](CheckFileIntegrity#user-content-createpattern)
   * 1  - [Generate guard](CheckFileIntegrity#user-content-guardgenerate)
@@ -103,6 +104,13 @@
 * 9 - [ADM File Converter](ADMFileConverter)
   * 0 - [Ini converter \(INI <=> GZ-INI\)](ADMFileConverter#user-content-iniconverter)
   * 1 - [ADM Journal converter \(ADM-JOURNAL => Text\)](ADMFileConverter#user-content-admjournalconverter)
+* 10 - [Directory Names Editor](DirectoryNamesEditor)
+  * 0  - [Escape file name \(WWW\)](FileNamesEditor#user-content-escapefilenamewww)
+  * 1  - [Pretty file name](FileNamesEditor#user-content-prettyfilename)
+  * 2  - [Add directory name prefix/suffix](DirectoryNamesEditor#user-content-adddirectorynameprefixsuffix)
+  * 3  - [Remove keywords from directory name](DirectoryNamesEditor#user-content-removekeywordsfromdirectoryname)
+  * 4  - [Insert string into directory name](DirectoryNamesEditor#user-content-insertstringintodirectoryname)
+  * 5  - [Replace keywords in directory name](DirectoryNamesEditor#user-content-replacekeywordsindirectoryname)
 * H - Help
   * 0  - Show documentation
   * 1  - Open config folder

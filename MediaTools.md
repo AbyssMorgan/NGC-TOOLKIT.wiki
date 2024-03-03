@@ -1,4 +1,4 @@
-<a id="MergeVideoAudio"></a>
+<a id="mergevideoaudio"></a>
 # Merge: Video + Audio
 
 This tool is used for merge video channel from one folder and audio from second folder.
@@ -16,7 +16,7 @@ Support:
 
 
 
-<a id="MediaTools"></a>
+<a id="mediatools"></a>
 # Merge: Video + SRT
 
 This tool is used for merge video and subtitles in .srt format.
@@ -36,7 +36,7 @@ Config:
 
 
 
-<a id="AvatarGenerator"></a>
+<a id="avatargenerator"></a>
 # Avatar Generator
 
 This tool is used for generate avatars from images.
@@ -55,7 +55,7 @@ Config:
 
 
 
-<a id="VideoFetchMediaInfo"></a>
+<a id="videofetchmediainfo"></a>
 # Video: Fetch media info
 
 This tools is used for get media info and write into csv format file
@@ -75,7 +75,7 @@ Config:
 
 
 
-<a id="ImageConverter"></a>
+<a id="imageconverter"></a>
 # Image converter
 
 This tool is used for convert images.
@@ -95,3 +95,19 @@ Config:
 - [AVE_COMPRESS_LEVEL_PNG](Config#user-content-ave_compress_level_png)
 - [AVE_COMPRESS_LEVEL_JPEG](Config#user-content-ave_compress_level_jpeg)
 - [AVE_COMPRESS_LEVEL_GIF](Config#user-content-ave_compress_level_gif)
+
+
+
+<a id="identmimetypeimages"></a>
+# Ident mime type: Images
+
+This tool is used to fix image extension by detecting mime type
+
+Data entered:
+- Folders (one or multiple, you can add more after confirm due to console limitations)
+
+Rules:
+- The tool will also scan files without extension
+
+Config:
+- [AVE_EXTENSIONS_PHOTO](Config#user-content-ave_extensions_photo) - scanned image extensions
