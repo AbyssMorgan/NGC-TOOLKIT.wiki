@@ -62,11 +62,12 @@ This tools is used for get media info and write into csv format file
 
 Data entered:
 - Input: (one folder)
+- Output (Empty, same as input)
 - Generate checksum if .md5 file not found
 
 Rules:
-- .csv file is saved into input folder as "AveMediaInfo.csv"
-- Cache is saved into input folder as "AveMediaInfo.csv"
+- .csv file is saved into output folder as "AveMediaInfo.csv"
+- Cache is saved into output folder as "AveMediaInfo.gz-ini"
 
 Config:
 - [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
