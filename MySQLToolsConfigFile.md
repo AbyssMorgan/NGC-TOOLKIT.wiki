@@ -1,6 +1,6 @@
 # MySQL Tools Config File
 
-For locate configuration file, run AVE-PHP and select tool 6 2, then edit \<label\>.ini
+For locate configuration file, run NGC-TOOLKIT and select tool 6 2, then edit \<label\>.ini
 
 <table>
 	<tr>

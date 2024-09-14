@@ -1,7 +1,7 @@
 # MySQL Tools Curl Callback
 
 Curl callback is www url than be called when perform mysql backup.
-When backup perform, AVE-PHP will be call url in GET method.
+When backup perform, NGC-TOOLKIT will be call url in GET method.
 
 - Example json:
 ```

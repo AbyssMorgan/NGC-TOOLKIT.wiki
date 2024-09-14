@@ -11,7 +11,7 @@ This tool make pattern for check file integrity.
 
 Data entered:
 - Input folder: Parent of container containing files and folders you want to add
-- Output folder: Folder where you want save pattern.ave-pat file (may be same as input)
+- Output folder: Folder where you want save pattern.ngc-pat file (may be same as input)
 - Name of pattern file (without extension)
 - Folders (one or multiple, you can add more after confirm due to console limitations)
 - Files (one or multiple, you can add more after confirm due to console limitations)
@@ -24,7 +24,7 @@ Data entered:
 This tool make database for check file integrity.
 
 Data entered:
-- Pattern: .ave-pat file
+- Pattern: .ngc-pat file
 
 Rules:
 - Database is saved into input folder
@@ -37,75 +37,75 @@ Rules:
 This tool check files integrity and print log with informations.
 
 Data entered:
-- Guard: .ave-guard
+- Guard: .ngc-guard
 
 Rules:
-- .ave-guard must be placed into input folder.
+- .ngc-guard must be placed into input folder.
 
 Config:
-- [AVE_DATA_FOLDER](Config#user-content-ave_data_folder) - output data folder
+- [DATA_FOLDER](Config#user-content-data_folder) - output data folder
 
 
 
 <a id="GetFilesTree"></a>
 # Get files tree
 
-This tool print all information contained inside .ave-guard file and write this to data file.
+This tool print all information contained inside .ngc-guard file and write this to data file.
 
 Data entered:
-- Guard: .ave-guard
+- Guard: .ngc-guard
 
 Rules:
-- .ave-guard must be placed into input folder.
+- .ngc-guard must be placed into input folder.
 
 
 
 <a id="UpdateRemoveMissing"></a>
 # Update guard: Remove missing files
 
-This tool update .ave-guard and remove missing files from database.
+This tool update .ngc-guard and remove missing files from database.
 
 Data entered:
-- Guard: .ave-guard
+- Guard: .ngc-guard
 
 Rules:
-- .ave-guard must be placed into input folder.
+- .ngc-guard must be placed into input folder.
 
 
 
 <a id="UpdateAddUnknown"></a>
 # Update guard: Add unknown files
 
-This tool update .ave-guard and unknown files from database.
+This tool update .ngc-guard and unknown files from database.
 
 Data entered:
-- Guard: .ave-guard
+- Guard: .ngc-guard
 
 Rules:
-- .ave-guard must be placed into input folder.
+- .ngc-guard must be placed into input folder.
 
 
 
 <a id="UpdateChanged"></a>
 # Update guard: Update changed files
 
-This tool update .ave-guard and update checksum for changed files.
+This tool update .ngc-guard and update checksum for changed files.
 
 Data entered:
-- Guard: .ave-guard
+- Guard: .ngc-guard
 
 Rules:
-- .ave-guard must be placed into input folder.
+- .ngc-guard must be placed into input folder.
 
 
 
 <a id="UpdateMissingAndUnknown"></a>
 # Update guard: Update missing + unknown
 
-This tool update .ave-guard and add unknown and remove missing files from database.
+This tool update .ngc-guard and add unknown and remove missing files from database.
 
 Data entered:
-- Guard: .ave-guard
+- Guard: .ngc-guard
 
 Rules:
-- .ave-guard must be placed into input folder.
+- .ngc-guard must be placed into input folder.

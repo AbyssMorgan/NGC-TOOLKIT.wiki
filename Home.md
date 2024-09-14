@@ -119,4 +119,4 @@
   * 4  - Open program folder
   * 5  - Check for updates
   * 6  - Restore default settings
-  * 7  - Install .ave-php script support (Windows)
+  * 7  - Install .ngcs script support (Windows)

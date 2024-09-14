@@ -12,7 +12,7 @@ Data entered:
 - FTP Pass
 
 Config:
-- Every mysql connection config is stored into "%LOCALAPPDATA%/AVE-AVE/FTP/{label}.ini"
+- Every mysql connection config is stored into "%LOCALAPPDATA%/NGC-TOOLKIT/FTP/{label}.ini"
 - [FTP Tools Config File](FTPToolsConfigFile)
 
 
@@ -59,7 +59,7 @@ Rules:
 - .csv file is saved into output folder as "FtpList \<datetime\>.csv"
 
 Config:
-- [AVE_CSV_SEPARATOR](Config#user-content-ave_csv_separator) - csv separator
+- [CSV_SEPARATOR](Config#user-content-csv_separator) - csv separator
 
 
 

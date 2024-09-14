@@ -32,7 +32,7 @@ Support:
 - Every mkvmerge supported formats
 
 Config:
-- [AVE_SUBTITLES_LANGUAGE](Config#user-content-ave_subtitles_language) - subtitles language code
+- [SUBTITLES_LANGUAGE](Config#user-content-subtitles_language) - subtitles language code
 
 
 
@@ -50,8 +50,8 @@ Rules:
 - This tool copy full directory structure
 
 Config:
-- [AVE_EXTENSIONS_PHOTO](Config#user-content-ave_extensions_photo) - scanned image extensions
-- [AVE_AVATAR_GENERATOR_VARIANTS](Config#user-content-ave_avatar_generator_variants) - distance variants
+- [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions
+- [AVATAR_GENERATOR_VARIANTS](Config#user-content-avatar_generator_variants) - distance variants
 
 
 
@@ -66,13 +66,13 @@ Data entered:
 - Generate checksum if .md5 file not found
 
 Rules:
-- .csv file is saved into output folder as "AveMediaInfo.csv"
-- Cache is saved into output folder as "AveMediaInfo.gz-ini"
+- .csv file is saved into output folder as "MediaInfo.csv"
+- Cache is saved into output folder as "MediaInfo.gz-ini"
 
 Config:
-- [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
-- [AVE_CSV_SEPARATOR](Config#user-content-ave_csv_separator) - csv separator
-- [AVE_QUALITY_SUFFIX](Config#user-content-ave_quality_suffix) - quality suffix
+- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
+- [CSV_SEPARATOR](Config#user-content-csv_separator) - csv separator
+- [QUALITY_SUFFIX](Config#user-content-quality_suffix) - quality suffix
 
 
 
@@ -91,11 +91,11 @@ Rules:
 - This tool will inform you when input folder contains unsupported files
 
 Config:
-- [AVE_EXTENSIONS_PHOTO](Config#user-content-ave_extensions_photo) - scanned image extensions
-- [AVE_COMPRESS_LEVEL_WEBP](Config#user-content-ave_compress_level_webp)
-- [AVE_COMPRESS_LEVEL_PNG](Config#user-content-ave_compress_level_png)
-- [AVE_COMPRESS_LEVEL_JPEG](Config#user-content-ave_compress_level_jpeg)
-- [AVE_COMPRESS_LEVEL_GIF](Config#user-content-ave_compress_level_gif)
+- [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions
+- [COMPRESS_LEVEL_WEBP](Config#user-content-compress_level_webp)
+- [COMPRESS_LEVEL_PNG](Config#user-content-compress_level_png)
+- [COMPRESS_LEVEL_JPEG](Config#user-content-compress_level_jpeg)
+- [COMPRESS_LEVEL_GIF](Config#user-content-compress_level_gif)
 
 
 
@@ -111,4 +111,4 @@ Rules:
 - The tool will also scan files without extension
 
 Config:
-- [AVE_EXTENSIONS_PHOTO](Config#user-content-ave_extensions_photo) - scanned image extensions
+- [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions

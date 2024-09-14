@@ -7,18 +7,18 @@ Data entered
 - Mode: Choose mode for operation and algorithm (optional), you can also make .idx file instead of rename files example mode: 0?l.
 
 Rules:
-- Ignore all extensions set in [AVE_IGNORE_VALIDATE_EXTENSIONS](Config#user-content-ave_ignore_validate_extensions)
-- Ignore all file names set in [AVE_IGNORE_VALIDATE_FILES](Config#user-content-ave_ignore_validate_files)
+- Ignore all extensions set in [IGNORE_VALIDATE_EXTENSIONS](Config#user-content-ignore_validate_extensions)
+- Ignore all file names set in [IGNORE_VALIDATE_FILES](Config#user-content-ignore_validate_files)
 
 Config:
-- [AVE_HASH_TO_UPPER](Config#user-content-ave_hash_to_upper) - save checksum in uppercase
-- [AVE_ACTION_AFTER_DUPLICATE](Config#user-content-ave_action_after_duplicate) - determine action after detect duplicate
-- [AVE_EXTENSION_TO_LOWER](Config#user-content-ave_extension_to_lower) - determine if auto change extension to lowercase
+- [HASH_TO_UPPER](Config#user-content-hash_to_upper) - save checksum in uppercase
+- [ACTION_AFTER_DUPLICATE](Config#user-content-action_after_duplicate) - determine action after detect duplicate
+- [EXTENSION_TO_LOWER](Config#user-content-extension_to_lower) - determine if auto change extension to lowercase
 
 Related tools:
 - [Validate CheckSum](FileFunctions#ValidateCheckSum)
 - [Anti Duplicates](FileFunctions#AntiDuplicates)
-- [AVE_DATA_FOLDER](Config#user-content-ave_data_folder) - output data folder
+- [DATA_FOLDER](Config#user-content-data_folder) - output data folder
 
 
 
@@ -32,12 +32,12 @@ Data entered:
 - Folders (one or multiple)
 
 Config:
-- [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions
-- [AVE_EXTENSIONS_PHOTO](Config#user-content-ave_extensions_photo) - scanned image extensions
-- [AVE_PART_SIZE](Config#user-content-ave_part_size) - part size for mode: g1 and s1
-- [AVE_EXTENSION_TO_LOWER](Config#user-content-ave_extension_to_lower) - determine if auto change extension to lowercase
-- [AVE_PREFIX_PHOTO](Config#user-content-ave_prefix_photo) - prefix for images
-- [AVE_PREFIX_VIDEO](Config#user-content-ave_prefix_video) - prefix for videos
+- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
+- [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions
+- [PART_SIZE](Config#user-content-part_size) - part size for mode: g1 and s1
+- [EXTENSION_TO_LOWER](Config#user-content-extension_to_lower) - determine if auto change extension to lowercase
+- [PREFIX_PHOTO](Config#user-content-prefix_photo) - prefix for images
+- [PREFIX_VIDEO](Config#user-content-prefix_video) - prefix for videos
 
 
 
@@ -55,13 +55,13 @@ Rules:
 - All related files are renamed
 
 Config:
-- [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions
-- [AVE_EXTENSIONS_AUDIO](Config#user-content-ave_extensions_audio) - scanned audio extensions
-- [AVE_HASH_TO_UPPER](Config#user-content-ave_hash_to_upper) - save checksum in uppercase
-- [AVE_EXTENSIONS_VIDEO_FOLLOW](Config#user-content-ave_extensions_video) - rename related file names (.srt and .webp is automatically renamed always due to different name)
-- [AVE_THUMBNAIL_COLUMN](Config#user-content-ave_thumbnail_column) - thumbnail columns
-- [AVE_THUMBNAIL_ROWS](Config#user-content-ave_thumbnail_rows) - thumbnail rows
-- [AVE_THUMBNAIL_WIDTH](Config#user-content-ave_thumbnail_width) - thumbnail total width
+- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
+- [EXTENSIONS_AUDIO](Config#user-content-extensions_audio) - scanned audio extensions
+- [HASH_TO_UPPER](Config#user-content-hash_to_upper) - save checksum in uppercase
+- [EXTENSIONS_VIDEO_FOLLOW](Config#user-content-extensions_video) - rename related file names (.srt and .webp is automatically renamed always due to different name)
+- [THUMBNAIL_COLUMN](Config#user-content-thumbnail_column) - thumbnail columns
+- [THUMBNAIL_ROWS](Config#user-content-thumbnail_rows) - thumbnail rows
+- [THUMBNAIL_WIDTH](Config#user-content-thumbnail_width) - thumbnail total width
 
 
 
@@ -83,7 +83,7 @@ Rules:
 - Every not detected format are skipped
 
 Config:
-- [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions
+- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
 
 
 
@@ -132,8 +132,8 @@ Data entered:
 - Folders (one or multiple)
 
 Config:
-- [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions
-- [AVE_EXTENSIONS_AUDIO](Config#user-content-ave_extensions_audio) - scanned audio extensions
+- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
+- [EXTENSIONS_AUDIO](Config#user-content-extensions_audio) - scanned audio extensions
 
 
 
@@ -159,8 +159,8 @@ Rules:
 - Filename must begin with the season and episode number in the format: S00E00{whatever}.{extension} or S00E000{whatever}.{extension}
 
 Config:
-- [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions
-- [AVE_EXTENSIONS_VIDEO_FOLLOW](Config#user-content-ave_extensions_video) - scanned additional extensions
+- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
+- [EXTENSIONS_VIDEO_FOLLOW](Config#user-content-extensions_video) - scanned additional extensions
 
 
 

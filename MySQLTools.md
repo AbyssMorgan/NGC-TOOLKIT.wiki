@@ -17,7 +17,7 @@ Data entered:
 - Lock tables during background backup (Y/N)
 
 Config:
-- Every mysql connection config is stored into "%LOCALAPPDATA%\\AVE-PHP\\MySQL\\{label}.ini"
+- Every mysql connection config is stored into "%LOCALAPPDATA%\\NGC-TOOLKIT\\MySQL\\{label}.ini"
 * [MySQL Tools Config File](MySQLToolsConfigFile)
 * [MySQL Tools Curl Callback](MySQLToolsCurlCallback)
 
@@ -61,8 +61,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
+- [BACKUP_COMPRESS_LEVEL](Config#user-content-backup_compress_level) - backup compress level
+- [BACKUP_COMPRESS_TYPE](Config#user-content-backup_compress_type) - backup compress type
 
 
 
@@ -103,7 +103,7 @@ Data entered:
 - MySQL: query or internal command (\@exit / \@close / \@open)
 
 Config:
-- [AVE_DATA_FOLDER](Config#user-content-ave_data_folder) - output data folder
+- [DATA_FOLDER](Config#user-content-data_folder) - output data folder
 
 
 
@@ -122,8 +122,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
+- [BACKUP_COMPRESS_LEVEL](Config#user-content-backup_compress_level) - backup compress level
+- [BACKUP_COMPRESS_TYPE](Config#user-content-backup_compress_type) - backup compress type
 
 
 
@@ -143,8 +143,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
+- [BACKUP_COMPRESS_LEVEL](Config#user-content-backup_compress_level) - backup compress level
+- [BACKUP_COMPRESS_TYPE](Config#user-content-backup_compress_type) - backup compress type
 
 
 
@@ -163,8 +163,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
+- [BACKUP_COMPRESS_LEVEL](Config#user-content-backup_compress_level) - backup compress level
+- [BACKUP_COMPRESS_TYPE](Config#user-content-backup_compress_type) - backup compress type
 
 
 
@@ -183,8 +183,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
+- [BACKUP_COMPRESS_LEVEL](Config#user-content-backup_compress_level) - backup compress level
+- [BACKUP_COMPRESS_TYPE](Config#user-content-backup_compress_type) - backup compress type
 
 
 
@@ -203,8 +203,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
+- [BACKUP_COMPRESS_LEVEL](Config#user-content-backup_compress_level) - backup compress level
+- [BACKUP_COMPRESS_TYPE](Config#user-content-backup_compress_type) - backup compress type
 
 
 
@@ -223,8 +223,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
+- [BACKUP_COMPRESS_LEVEL](Config#user-content-backup_compress_level) - backup compress level
+- [BACKUP_COMPRESS_TYPE](Config#user-content-backup_compress_type) - backup compress type
 
 
 
@@ -243,8 +243,8 @@ Rules:
 - If export fail, then table will be skipped
 
 Config:
-- [AVE_BACKUP_COMPRESS_LEVEL](Config#user-content-ave_backup_compress_level) - backup compress level
-- [AVE_BACKUP_COMPRESS_TYPE](Config#user-content-ave_backup_compress_type) - backup compress type
+- [BACKUP_COMPRESS_LEVEL](Config#user-content-backup_compress_level) - backup compress level
+- [BACKUP_COMPRESS_TYPE](Config#user-content-backup_compress_type) - backup compress type
 
 
 

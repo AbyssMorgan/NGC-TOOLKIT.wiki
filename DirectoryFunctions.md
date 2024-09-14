@@ -28,8 +28,8 @@ Data entered:
 - Extensions (Empty for all, separate with spaces for multiple)
 
 Config:
-- [AVE_CSV_SEPARATOR](Config#user-content-ave_csv_separator) - csv separator
-- [AVE_DATA_FOLDER](Config#user-content-ave_data_folder) - output data folder
+- [CSV_SEPARATOR](Config#user-content-csv_separator) - csv separator
+- [DATA_FOLDER](Config#user-content-data_folder) - output data folder
 
 Example results:
 ```

@@ -52,9 +52,9 @@ Rules:
 - The output directory will be created in the specified input folder.
 
 Config:
-- [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
-- [AVE_EXTENSIONS_PHOTO](Config#user-content-ave_extensions_photo) - scanned image extensions
-- [AVE_QUALITY_SUFFIX](Config#user-content-ave_quality_suffix) - quality suffix
+- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
+- [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions
+- [QUALITY_SUFFIX](Config#user-content-quality_suffix) - quality suffix
 
 
 
@@ -70,7 +70,7 @@ Rules:
 - The output directory will be created in processed file folder.
 
 Config:
-- [AVE_EXTENSIONS_PHOTO](Config#user-content-ave_extensions_photo) - scanned image extensions
+- [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions
 
 
 
@@ -86,7 +86,7 @@ Rules:
 - The output directory will be created in processed file folder.
 
 Config:
-- [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
+- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
 
 
 
@@ -104,9 +104,9 @@ Rules:
 - All related files are renamed
 
 Config:
-- [AVE_EXTENSIONS_VIDEO](Config#user-content-ave_extensions_video) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
-- [AVE_EXTENSIONS_AUDIO](Config#user-content-ave_extensions_audio) - scanned audio extensions (Can be extended with all ffmpeg supported extensions)
-- [AVE_EXTENSIONS_VIDEO_FOLLOW](Config#user-content-ave_extensions_video) - rename related file names (.srt and .webp is automatically renamed always due to different name)
+- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
+- [EXTENSIONS_AUDIO](Config#user-content-extensions_audio) - scanned audio extensions (Can be extended with all ffmpeg supported extensions)
+- [EXTENSIONS_VIDEO_FOLLOW](Config#user-content-extensions_video) - rename related file names (.srt and .webp is automatically renamed always due to different name)
 
 
 
