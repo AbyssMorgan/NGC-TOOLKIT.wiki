@@ -81,6 +81,7 @@ Rules:
 - Format: [S{number}.E{number}]{whatever}.{extension} -> S{number}E{number}.{extension}
 - Format: [S0.E{number}]{whatever}.{extension} -> S01E{number}.{extension}
 - Every not detected format are skipped
+- subtitles file names also will change
 
 Config:
 - [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
