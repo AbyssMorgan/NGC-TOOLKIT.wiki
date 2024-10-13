@@ -41,7 +41,7 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 	<tr>
 		<td><a id="EXTENSIONS_VIDEO_FOLLOW"></a>EXTENSIONS_VIDEO_FOLLOW</td>
 		<td>String</td>
-		<td>md5 sha256 crc32 whirlpool srt</td>
+		<td>md5 sha256 crc32 whirlpool webp srt ass vtt</td>
 		<td>-</td>
 		<td>Scanned additional extensions</td>
 	</tr>
