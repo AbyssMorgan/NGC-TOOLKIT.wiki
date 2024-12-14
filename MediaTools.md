@@ -99,16 +99,13 @@ Config:
 
 
 
-<a id="identmimetypeimages"></a>
-# Ident mime type: Images
+<a id="identmimetype"></a>
+# Ident mime type
 
-This tool is used to fix image extension by detecting mime type
+This tool is used to fix files extension by detecting mime type
 
 Data entered:
 - Folders (one or multiple, you can add more after confirm due to console limitations)
 
 Rules:
 - The tool will also scan files without extension
-
-Config:
-- [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions

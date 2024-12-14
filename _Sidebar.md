@@ -52,7 +52,7 @@
   * 2  - [Avatar generator](MediaTools#user-content-avatargenerator)
   * 3  - [Video: Fetch media info](MediaTools#user-content-videofetchmediainfo)
   * 4  - [Image converter](MediaTools#user-content-imageconverter)
-  * 5  - [Ident mime type: Images](MediaTools#user-content-identmimetypeimages)
+  * 5  - [Ident mime type](MediaTools#user-content-identmimetype)
 * 5 - [Check File Integrity](CheckFileIntegrity)
   * 0  - [Create pattern](CheckFileIntegrity#user-content-createpattern)
   * 1  - [Generate guard](CheckFileIntegrity#user-content-guardgenerate)
