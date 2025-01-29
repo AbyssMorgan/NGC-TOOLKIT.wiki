@@ -41,6 +41,7 @@
   * 6  - [Sort Media: Duration](MediaSorter#user-content-sortmediaduration)
   * 7  - [Sort Files: Size](MediaSorter#user-content-sortfilessize)
   * 8  - [Sort Folders: Items quantity \(First parent\)](MediaSorter#user-content-sortfoldersquantity)
+  * 9  - [Sort Images: Monochrome](MediaSorter#user-content-sortimagesmonochrome)
 * 3 - [Directory Functions](DirectoryFunctions)
   * 0  - [Delete empty folders](DirectoryFunctions#user-content-deleteemptyfolders)
   * 1  - [Force load icon \(desktop.ini\)](DirectoryFunctions#user-content-forceloadicon)

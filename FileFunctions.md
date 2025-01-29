@@ -53,7 +53,7 @@ Data entered:
 Rules:
 - If output file already exists then tool will remove file before create new
 - Created file reserves disk space
-- File names will be always in following format "NGC-TOOLKIT-<32 bytes>.tmp"
+- File names will be always in following format "NGC_TOOLKIT_<32 bytes>.tmp"
 
 Config:
 - [WRITE_BUFFER_SIZE](Config#user-content-write_buffer_size) - write buffer size

@@ -122,7 +122,7 @@ Data entered:
 
 Rules:
 - The output directory will be created in the specified input folder.
-- If file size is 100 KB and you determine interval 256 KB then the file will be moved in a folder named 256.00 KB
+- If file size is 100 KiB and you determine interval 256 KiB then the file will be moved in a folder named 256.00 KiB
 
 
 
@@ -139,3 +139,19 @@ Rules:
 - The output directory will be created in the specified input folder.
 - If files quantity is 20 and you determine interval 25 then the file will be moved in a folder named 25
 - Only first sub folder inside input will be processed
+
+
+
+<a id="sortimagesmonochrome"></a>
+# Sort Images: Monochrome
+
+This tool is used for separate images in monochrome style.
+
+Data entered:
+- Folders (one or multiple)
+
+Rules:
+- Generate two folders inside every last target file folder: Monochrome and Normal
+
+Config:
+- [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions

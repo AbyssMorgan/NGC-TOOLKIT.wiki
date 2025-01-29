@@ -209,8 +209,8 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 	<tr>
 		<td><a id="WRITE_BUFFER_SIZE"></a>WRITE_BUFFER_SIZE</td>
 		<td>String</td>
-		<td>64 MB</td>
-		<td>Integer + unit: B, KB, MB, GB, TB, PB, EB, ZB, YB</td>
+		<td>64 MiB</td>
+		<td>Integer + unit: B, KiB, MiB, GiB, TiB, PiB, EiB, ZiB, YiB</td>
 		<td>Determine how much bytes will be buffered before write into file</td>
 	</tr>
 	<tr>
