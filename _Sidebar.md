@@ -34,7 +34,7 @@
 * 2 - [Media Sorter](MediaSorter)
   * 0  - [Sort Files: Date](MediaSorter#user-content-sortdate)
   * 1  - [Sort Files: Extension](MediaSorter#user-content-sortextension)
-  * 2  - [Sort Gif: Animated](MediaSorter#user-content-sortgifanimated)
+  * 2  - [Sort GIF/WEBP: Animated/NotAnimated](MediaSorter#user-content-sortgifanimated)
   * 3  - [Sort Media: Quality](MediaSorter#user-content-sortmediaquality)
   * 4  - [Sort Images: Colors count](MediaSorter#user-content-sortimagescolor)
   * 5  - [Sort Videos: Auto detect series name](MediaSorter#user-content-sortvideosautodetectseriesname)

@@ -27,9 +27,9 @@ Rules:
 
 
 <a id="sortgifanimated"></a>
-# Sort Gif: Animated
+# Sort GIF/WEBP: Animated/NotAnimated
 
-This tool is used for split .gif with animation and without animation
+This tool is used for split .gif/.webp with animation and without animation
 
 Data entered:
 - Folders (one or multiple)

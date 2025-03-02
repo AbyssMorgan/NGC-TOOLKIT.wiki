@@ -53,20 +53,6 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>Ignore extensions when process <a href="https://github.com/AbyssMorgan/NGC-TOOLKIT/wiki/FileFunctions#ValidateCheckSum">Validate CheckSum</a></td>
 	</tr>
 	<tr>
-		<td><a id="EXTENSION_TO_LOWER"></a>EXTENSION_TO_LOWER</td>
-		<td>Bool</td>
-		<td>true</td>
-		<td>true / false</td>
-		<td>-</td>
-	</tr>
-	<tr>
-		<td><a id="HASH_TO_UPPER"></a>HASH_TO_UPPER</td>
-		<td>Bool</td>
-		<td>true</td>
-		<td>true / false</td>
-		<td>-</td>
-	</tr>
-	<tr>
 		<td><a id="LOAD_IDX_CHECKSUM"></a>LOAD_IDX_CHECKSUM</td>
 		<td>Bool</td>
 		<td>true</td>
@@ -296,21 +282,61 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 	<tr>
 		<td><a id="LOG_FOLDER"></a>LOG_FOLDER</td>
 		<td>String</td>
-		<td>/var/log/NGC-TOOLKIT</td>
+		<td>$HOME/.local/share/NGC-TOOLKIT</td>
 		<td>-</td>
 		<td>-</td>
 	</tr>
 	<tr>
 		<td><a id="DATA_FOLDER"></a>DATA_FOLDER</td>
 		<td>String</td>
-		<td>/etc/NGC-TOOLKIT/Data</td>
+		<td>$HOME/.config/NGC-TOOLKIT/Data</td>
 		<td>-</td>
 		<td>Folder for generated data</td>
 	</tr>
 	<tr>
 		<td><a id="BUFFER_FOLDER"></a>BUFFER_FOLDER</td>
 		<td>String</td>
-		<td>/etc/NGC-TOOLKIT/Buffer</td>
+		<td>$HOME/.config/NGC-TOOLKIT/Buffer</td>
+		<td>-</td>
+		<td>Default folder for save (AppBuffer)[https://github.com/AbyssMorgan/NGC-TOOLKIT/blob/master/includes/services/AppBuffer.php]</td>
+	</tr>
+	<tr>
+		<td><a id="OPEN_FILE_BINARY"></a>OPEN_FILE_BINARY</td>
+		<td>String</td>
+		<td>xdg-open | nautilus | dolphin</td>
+		<td>-</td>
+		<td>Determine GUI program for open files</td>
+	</tr>
+</table>
+
+# Config (Mac OS)
+
+<table>
+	<tr>
+		<th>Key</th>
+		<th>Type</th>
+		<th>Default</th>
+		<th>Available values</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td><a id="LOG_FOLDER"></a>LOG_FOLDER</td>
+		<td>String</td>
+		<td>$HOME/Library/Logs/NGC-TOOLKIT</td>
+		<td>-</td>
+		<td>-</td>
+	</tr>
+	<tr>
+		<td><a id="DATA_FOLDER"></a>DATA_FOLDER</td>
+		<td>String</td>
+		<td>$HOME/Library/Application Support/NGC-TOOLKIT/Data</td>
+		<td>-</td>
+		<td>Folder for generated data</td>
+	</tr>
+	<tr>
+		<td><a id="BUFFER_FOLDER"></a>BUFFER_FOLDER</td>
+		<td>String</td>
+		<td>$HOME/Library/Application Support/NGC-TOOLKIT/Buffer</td>
 		<td>-</td>
 		<td>Default folder for save (AppBuffer)[https://github.com/AbyssMorgan/NGC-TOOLKIT/blob/master/includes/services/AppBuffer.php]</td>
 	</tr>

@@ -11,9 +11,7 @@ Rules:
 - Ignore all file names set in [IGNORE_VALIDATE_FILES](Config#user-content-ignore_validate_files)
 
 Config:
-- [HASH_TO_UPPER](Config#user-content-hash_to_upper) - save checksum in uppercase
 - [ACTION_AFTER_DUPLICATE](Config#user-content-action_after_duplicate) - determine action after detect duplicate
-- [EXTENSION_TO_LOWER](Config#user-content-extension_to_lower) - determine if auto change extension to lowercase
 
 Related tools:
 - [Validate CheckSum](FileFunctions#ValidateCheckSum)
@@ -35,7 +33,6 @@ Config:
 - [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
 - [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions
 - [PART_SIZE](Config#user-content-part_size) - part size for mode: g1 and s1
-- [EXTENSION_TO_LOWER](Config#user-content-extension_to_lower) - determine if auto change extension to lowercase
 - [PREFIX_PHOTO](Config#user-content-prefix_photo) - prefix for images
 - [PREFIX_VIDEO](Config#user-content-prefix_video) - prefix for videos
 
@@ -57,7 +54,6 @@ Rules:
 Config:
 - [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
 - [EXTENSIONS_AUDIO](Config#user-content-extensions_audio) - scanned audio extensions
-- [HASH_TO_UPPER](Config#user-content-hash_to_upper) - save checksum in uppercase
 - [EXTENSIONS_VIDEO_FOLLOW](Config#user-content-extensions_video) - rename related file names (.srt and .webp is automatically renamed always due to different name)
 - [THUMBNAIL_COLUMN](Config#user-content-thumbnail_column) - thumbnail columns
 - [THUMBNAIL_ROWS](Config#user-content-thumbnail_rows) - thumbnail rows
