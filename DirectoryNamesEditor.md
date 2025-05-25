@@ -1,7 +1,7 @@
-<a id="EscapeDirectoryNameWWW"></a>
+<a id="tool-d3-0"></a>
 # Escape file name (WWW)
 
-This tool is used for escape directory name for WWW server
+This tool is used for escape directory name for WWW server.
 
 Data entered:
 - Folders (one or multiple)
@@ -15,7 +15,7 @@ Notice:
 
 
 
-<a id="PrettyDirectoryName"></a>
+<a id="tool-d3-1"></a>
 # Pretty directory name
 
 This tool is used for make pretty directory name.
@@ -34,10 +34,10 @@ Rules:
 
 
 
-<a id="AddDirectoryNamePrefixSuffix"></a>
+<a id="tool-d3-2"></a>
 # Add directory name prefix/suffix
 
-This tool is used for add prefix or/and suffix into directory name
+This tool is used for add prefix or/and suffix into directory name.
 
 Data entered:
 - Folders (one or multiple)
@@ -51,10 +51,10 @@ Rules:
 
 
 
-<a id="RemoveKeywordsFromDirectoryName"></a>
+<a id="tool-d3-3"></a>
 # Remove keywords from directory name
 
-This tool is used for remove specific keywords from directory name
+This tool is used for remove specific keywords from directory name.
 
 Data entered:
 - Mode
@@ -70,10 +70,10 @@ Rules:
 
 
 
-<a id="InsertStringIntoDirectoryName"></a>
+<a id="tool-d3-4"></a>
 # Insert string into directory name
 
-This tool is used for insert string into directory name
+This tool is used for insert string into directory name.
 
 Data entered:
 - Offset
@@ -87,10 +87,10 @@ Rules:
 
 
 
-<a id="ReplaceKeywordsInDirectoryName"></a>
+<a id="tool-d3-5"></a>
 # Replace keywords in directory name
 
-This tool is used for replace keywords string into replacement in directory name
+This tool is used for replace keywords string into replacement in directory name.
 
 Data entered:
 - Folders (one or multiple)

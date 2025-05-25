@@ -1,4 +1,4 @@
-<a id="AntiDuplicates"></a>
+<a id="tool-f1-0"></a>
 # Anti Duplicates
 
 This tool is used for delete/rename duplicate files compared by checksum or name.
@@ -8,7 +8,7 @@ Data entered:
 - Folders (one or multiple or .idx files)
 
 Rules:
-- If config [LOAD_IDX_CHECKSUM](Config#user-content-load_idx_checksum) is set to true then files with the .idx extension passed to the folders parameter or located in folders will be loaded checksum / file lists.
+- Files with the .idx extension passed to the folders parameter or located in folders will be loaded checksum / file lists.
 - Ignore all extensions set in [IGNORE_VALIDATE_EXTENSIONS](Config#user-content-ignore_validate_extensions)
 - Ignore all file names set in [IGNORE_VALIDATE_FILES](Config#user-content-ignore_validate_files)
 
@@ -21,7 +21,7 @@ C:\myfolder\3CAB9728A1A1EF89C4E8FCDE8BFDD364.jpg
 
 
 
-<a id="ValidateCheckSum"></a>
+<a id="tool-f1-1"></a>
 # Validate CheckSum
 
 This tool is used for validate file checksum.
@@ -39,7 +39,7 @@ Related tools
 
 
 
-<a id="RandomFileGenerator"></a>
+<a id="tool-f1-2"></a>
 # Random File Generator
 
 This tool is used for generate random files.
@@ -60,13 +60,14 @@ Config:
 
 
 
-<a id="OverwriteFoldersContent"></a>
+<a id="tool-f1-3"></a>
 # Overwrite folders content
 
 This tool is used for overwrite all files in folders, without change file structure and size.
 
 Data entered:
 - Folders (one or multiple)
+- Extensions (Empty for all, separate with spaces for multiple)
 
 Rules:
 - Preserve folders structure
@@ -77,10 +78,10 @@ Config:
 
 
 
-<a id="MoveFilesWithStructure"></a>
+<a id="tool-f1-4"></a>
 # Move files with structure
 
-This tool is used for move files with folder structure
+This tool is used for move files with folder structure.
 
 Data entered:
 - Input: (one folder: different than output)
@@ -94,10 +95,10 @@ Rules:
 
 
 
-<a id="CopyFilesWithStructure"></a>
+<a id="tool-f1-5"></a>
 # Copy files with structure
 
-This tool is used for copy files with folder structure
+This tool is used for copy files with folder structure.
 
 Data entered:
 - Input: (one folder: different than output)
@@ -111,7 +112,7 @@ Rules:
 
 
 
-<a id="CloneFilesWithStructure"></a>
+<a id="tool-f1-6"></a>
 # Clone files with structure
 
 This tool is used for sync files with folder structure. 

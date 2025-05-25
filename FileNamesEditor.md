@@ -1,7 +1,7 @@
-<a id="CheckSum"></a>
+<a id="tool-f3-0"></a>
 # Generate names: CheckSum
 
-This tool is used for rename any files into {prefix or no}{HASH}.{extension} format
+This tool is used for rename any files into {prefix or no}{HASH}.{extension} format.
 
 Data entered
 - Mode: Choose mode for operation and algorithm (optional), you can also make .idx file instead of rename files example mode: 0?l.
@@ -14,13 +14,13 @@ Config:
 - [ACTION_AFTER_DUPLICATE](Config#user-content-action_after_duplicate) - determine action after detect duplicate
 
 Related tools:
-- [Validate CheckSum](FileFunctions#ValidateCheckSum)
-- [Anti Duplicates](FileFunctions#AntiDuplicates)
+- [Validate CheckSum](FileFunctions#tool-f1-1)
+- [Anti Duplicates](FileFunctions#tool-f1-0)
 - [DATA_FOLDER](Config#user-content-data_folder) - output data folder
 
 
 
-<a id="Number"></a>
+<a id="tool-f3-1"></a>
 # Generate names: Number (Video/Images)
 
 This tool is used for rename video/images files into PREFIX_{number}_{number} format.
@@ -30,18 +30,16 @@ Data entered:
 - Folders (one or multiple)
 
 Config:
-- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
-- [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions
 - [PART_SIZE](Config#user-content-part_size) - part size for mode: g1 and s1
 - [PREFIX_PHOTO](Config#user-content-prefix_photo) - prefix for images
 - [PREFIX_VIDEO](Config#user-content-prefix_video) - prefix for videos
 
 
 
-<a id="VideoGenerator"></a>
+<a id="tool-f3-2"></a>
 # Generate video: CheckSum/Resolution/Thumbnail
 
-This tool is used for generate video CheckSum/Resolution/Thumbnail
+This tool is used for generate video CheckSum/Resolution/Thumbnail.
 
 Data entered:
 - Mode: Choose mode for operation and algorithm (optional)
@@ -52,8 +50,6 @@ Rules:
 - All related files are renamed
 
 Config:
-- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
-- [EXTENSIONS_AUDIO](Config#user-content-extensions_audio) - scanned audio extensions
 - [EXTENSIONS_VIDEO_FOLLOW](Config#user-content-extensions_video) - rename related file names (.srt and .webp is automatically renamed always due to different name)
 - [THUMBNAIL_COLUMN](Config#user-content-thumbnail_column) - thumbnail columns
 - [THUMBNAIL_ROWS](Config#user-content-thumbnail_rows) - thumbnail rows
@@ -61,10 +57,10 @@ Config:
 
 
 
-<a id="GenerateSeriesName"></a>
+<a id="tool-f3-3"></a>
 # Generate series name: S00E00 etc.
 
-This tool is used for escape file name to S00E00 formats
+This tool is used for escape file name to S00E00 format.
 
 Data entered:
 - Folders (one or multiple)
@@ -79,18 +75,16 @@ Rules:
 - Every not detected format are skipped
 - subtitles file names also will change
 
-Config:
-- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
 
 
-
-<a id="EscapeFileNameWWW"></a>
+<a id="tool-f3-4"></a>
 # Escape file name (WWW)
 
-This tool is used for escape file name for WWW server
+This tool is used for escape file name for WWW server.
 
 Data entered:
 - Folders (one or multiple)
+- Extensions (Empty for all, separate with spaces for multiple)
 
 Rules:
 - Double spaces reduce
@@ -101,7 +95,7 @@ Notice:
 
 
 
-<a id="PrettyFileName"></a>
+<a id="tool-f3-5"></a>
 # Pretty file name
 
 This tool is used for make pretty file name.
@@ -120,24 +114,20 @@ Rules:
 
 
 
-<a id="RemoveYouTubeQualityTag"></a>
+<a id="tool-f3-6"></a>
 # Remove YouTube quality tag
 
-This tool is used for remove Youtube quality tag from file name, example: (128kbit_AAC)
+This tool is used for remove Youtube quality tag from file name, example: (128kbit_AAC).
 
 Data entered:
 - Folders (one or multiple)
 
-Config:
-- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
-- [EXTENSIONS_AUDIO](Config#user-content-extensions_audio) - scanned audio extensions
 
 
-
-<a id="SeriesEpisodeEditor"></a>
+<a id="tool-f3-7"></a>
 # Series episode editor
 
-This tool is used for rename multiple series files and change season or reorder episodes
+This tool is used for rename multiple series files and change season or reorder episodes.
 
 Data entered (Season editor):
 - Mode
@@ -156,15 +146,14 @@ Rules:
 - Filename must begin with the season and episode number in the format: S00E00{whatever}.{extension} or S00E000{whatever}.{extension}
 
 Config:
-- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions
 - [EXTENSIONS_VIDEO_FOLLOW](Config#user-content-extensions_video) - scanned additional extensions
 
 
 
-<a id="AddFileNamePrefixSuffix"></a>
+<a id="tool-f3-8"></a>
 # Add file name prefix/suffix
 
-This tool is used for add prefix or/and suffix into file name
+This tool is used for add prefix or/and suffix into file name.
 
 Data entered:
 - Folders (one or multiple)
@@ -178,10 +167,10 @@ Rules:
 
 
 
-<a id="RemoveKeywordsFromFileName"></a>
+<a id="tool-f3-9"></a>
 # Remove keywords from file name
 
-This tool is used for remove specific keywords from file name
+This tool is used for remove specific keywords from file name.
 
 Data entered:
 - Mode
@@ -197,10 +186,10 @@ Rules:
 
 
 
-<a id="InsertStringIntoFileName"></a>
+<a id="tool-f3-10"></a>
 # Insert string into file name
 
-This tool is used for insert string into file name
+This tool is used for insert string into file name.
 
 Data entered:
 - Offset
@@ -214,10 +203,10 @@ Rules:
 
 
 
-<a id="ReplaceKeywordsInFileName"></a>
+<a id="tool-f3-11"></a>
 # Replace keywords in file name
 
-This tool is used for replace keywords string into replacement in file name
+This tool is used for replace keywords string into replacement in file name.
 
 Data entered:
 - Folders (one or multiple)
@@ -235,7 +224,7 @@ Rules:
 
 
 
-<a id="ExtensionChange"></a>
+<a id="tool-f3-12"></a>
 # Extension change
 
 This tool is used for change files extensions.

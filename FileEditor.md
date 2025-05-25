@@ -1,7 +1,7 @@
-<a id="ReplaceKeywordsInFiles"></a>
+<a id="tool-f4-0"></a>
 # Replace keywords in files
 
-This tool is used for replace keywords string into replacement inside text files
+This tool is used for replace keywords string into replacement inside text files.
 
 Data entered:
 - Folders (one or multiple)
@@ -20,10 +20,10 @@ Rules:
 
 
 
-<a id="RemoveKeywordsInFiles"></a>
+<a id="tool-f4-1"></a>
 # Remove keywords in files
 
-This tool is used for remove keywords string inside text files
+This tool is used for remove keywords string inside text files.
 
 Data entered:
 - Folders (one or multiple)
@@ -43,10 +43,10 @@ Rules:
 
 
 
-<a id="RemoveDuplicateLinesInFile"></a>
+<a id="tool-f4-2"></a>
 # Remove duplicate lines in file
 
-This tool is used for remove duplicate lines inside text files
+This tool is used for remove duplicate lines inside text files.
 
 Data entered:
 - Single text file
@@ -60,10 +60,10 @@ Rules:
 
 
 
-<a id="SplitFileByLinesCount"></a>
+<a id="tool-f4-3"></a>
 # Split file by lines count
 
-This tool is used for split text file by lines count
+This tool is used for split text file by lines count.
 
 Data entered:
 - Lines limit
@@ -78,10 +78,10 @@ Rules:
 
 
 
-<a id="SplitFileBySize"></a>
+<a id="tool-f4-4"></a>
 # Split file by size \(Binary\)
 
-This tool is used for split file by bytes
+This tool is used for split file by bytes.
 
 Data entered:
 - Size (The maximum size of each part)
@@ -91,10 +91,10 @@ Rules:
 - Preserve original file
 - Generates files with the following names \<original_name\>_\<6_digit_part_id\>.\<extension\>
 
-<a id="ReverseFileLines"></a>
+<a id="tool-f4-5"></a>
 # Reverse text file lines
 
-This tool is used for reverse text file lines
+This tool is used for reverse text file lines.
 
 Data entered:
 - Single text file
@@ -107,10 +107,10 @@ Rules:
 
 
 
-<a id="prettyfilecontent"></a>
+<a id="tool-f4-6"></a>
 # Pretty file content
 
-This tool is equivalent to [Pretty file name](FileNamesEditor#user-content-prettyfilename), except that it operates on the content of the file
+This tool is equivalent to [Pretty file name](FileNamesEditor#user-content-tool-f3-5), except that it operates on the content of the file.
 
 Data entered:
 - Flags (type in one line, default BC)

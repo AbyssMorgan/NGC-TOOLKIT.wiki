@@ -18,27 +18,6 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>Determine action after detect duplicate</td>
 	</tr>
 	<tr>
-		<td><a id="EXTENSIONS_PHOTO"></a>EXTENSIONS_PHOTO</td>
-		<td>String</td>
-		<td>bmp avif gd2 gd gif jpeg jpg png tga wbmp webp xbm xpm</td>
-		<td>-</td>
-		<td>Scanned image extensions</td>
-	</tr>
-	<tr>
-		<td><a id="EXTENSIONS_VIDEO"></a>EXTENSIONS_VIDEO</td>
-		<td>String</td>
-		<td>avi mp4 webm wmv mkv</td>
-		<td>-</td>
-		<td>Scanned video extensions</td>
-	</tr>
-	<tr>
-		<td><a id="EXTENSIONS_AUDIO"></a>EXTENSIONS_AUDIO</td>
-		<td>String</td>
-		<td>mp3 ogg m4a wav aac opus m4a</td>
-		<td>-</td>
-		<td>Scanned audio extensions</td>
-	</tr>
-	<tr>
 		<td><a id="EXTENSIONS_VIDEO_FOLLOW"></a>EXTENSIONS_VIDEO_FOLLOW</td>
 		<td>String</td>
 		<td>md5 sha256 crc32 whirlpool webp srt ass vtt</td>
@@ -50,14 +29,7 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>String</td>
 		<td>md5 sha256 crc32 whirlpool srt ngc-guard ngc-pat</td>
 		<td>-</td>
-		<td>Ignore extensions when process <a href="https://github.com/AbyssMorgan/NGC-TOOLKIT/wiki/FileFunctions#ValidateCheckSum">Validate CheckSum</a></td>
-	</tr>
-	<tr>
-		<td><a id="LOAD_IDX_CHECKSUM"></a>LOAD_IDX_CHECKSUM</td>
-		<td>Bool</td>
-		<td>true</td>
-		<td>true / false</td>
-		<td>-</td>
+		<td>Ignore extensions when process <a href="https://github.com/AbyssMorgan/NGC-TOOLKIT/wiki/FileFunctions#tool-f1-1">Validate CheckSum</a></td>
 	</tr>
 	<tr>
 		<td><a id="PART_SIZE"></a>PART_SIZE</td>
@@ -79,13 +51,6 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>VID</td>
 		<td>-</td>
 		<td>-</td>
-	</tr>
-	<tr>
-		<td><a id="QUALITY_SUFFIX"></a>QUALITY_SUFFIX</td>
-		<td>String</td>
-		<td>p</td>
-		<td>-</td>
-		<td>Suffix added to quality</td>
 	</tr>
 	<tr>
 		<td><a id="THUMBNAIL_COLUMN"></a>THUMBNAIL_COLUMN</td>
@@ -113,7 +78,7 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>String</td>
 		<td>desktop.ini</td>
 		<td>desktop.ini;.htaccess</td>
-		<td>Ignore file names when process <a href="https://github.com/AbyssMorgan/NGC-TOOLKIT/wiki/FileFunctions#ValidateCheckSum">Validate CheckSum</a></td>
+		<td>Ignore file names when process <a href="https://github.com/AbyssMorgan/NGC-TOOLKIT/wiki/FileFunctions#tool-f1-1">Validate CheckSum</a></td>
 	</tr>
 	<tr>
 		<td><a id="SUBTITLES_LANGUAGE"></a>SUBTITLES_LANGUAGE</td>
@@ -149,13 +114,6 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>true</td>
 		<td>true / false</td>
 		<td>Determine if save error logs</td>
-	</tr>
-	<tr>
-		<td><a id="SHOW_LOGO"></a>SHOW_LOGO</td>
-		<td>Bool</td>
-		<td>true</td>
-		<td>true / false</td>
-		<td>Determine if show logo</td>
 	</tr>
 	<tr>
 		<td><a id="AVATAR_GENERATOR_VARIANTS"></a>AVATAR_GENERATOR_VARIANTS</td>
@@ -227,6 +185,13 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>-</td>
 		<td>Determine compress quality</td>
 	</tr>
+	<tr>
+		<td><a id="COLOR"></a>COLOR</td>
+		<td>String</td>
+		<td>9F</td>
+		<td>Windows CMD colors palette</td>
+		<td>Sets the color of the console</td>
+	</tr>
 </table>
 
 # Config (Windows)
@@ -253,20 +218,6 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>-</td>
 		<td>Folder for generated data</td>
 	</tr>
-	<tr>
-		<td><a id="BUFFER_FOLDER"></a>BUFFER_FOLDER</td>
-		<td>String</td>
-		<td>%LOCALAPPDATA%\NGC-TOOLKIT\Buffer</td>
-		<td>-</td>
-		<td>Default folder for save (AppBuffer)[https://github.com/AbyssMorgan/NGC-TOOLKIT/blob/master/includes/services/AppBuffer.php]</td>
-	</tr>
-	<tr>
-		<td><a id="COLOR"></a>COLOR</td>
-		<td>String</td>
-		<td>9F</td>
-		<td>Windows CMD colors</td>
-		<td>Sets the color of the console</td>
-	</tr>
 </table>
 
 # Config (Linux)
@@ -292,13 +243,6 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>$HOME/.config/NGC-TOOLKIT/Data</td>
 		<td>-</td>
 		<td>Folder for generated data</td>
-	</tr>
-	<tr>
-		<td><a id="BUFFER_FOLDER"></a>BUFFER_FOLDER</td>
-		<td>String</td>
-		<td>$HOME/.config/NGC-TOOLKIT/Buffer</td>
-		<td>-</td>
-		<td>Default folder for save (AppBuffer)[https://github.com/AbyssMorgan/NGC-TOOLKIT/blob/master/includes/services/AppBuffer.php]</td>
 	</tr>
 	<tr>
 		<td><a id="OPEN_FILE_BINARY"></a>OPEN_FILE_BINARY</td>
@@ -332,13 +276,6 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>$HOME/Library/Application Support/NGC-TOOLKIT/Data</td>
 		<td>-</td>
 		<td>Folder for generated data</td>
-	</tr>
-	<tr>
-		<td><a id="BUFFER_FOLDER"></a>BUFFER_FOLDER</td>
-		<td>String</td>
-		<td>$HOME/Library/Application Support/NGC-TOOLKIT/Buffer</td>
-		<td>-</td>
-		<td>Default folder for save (AppBuffer)[https://github.com/AbyssMorgan/NGC-TOOLKIT/blob/master/includes/services/AppBuffer.php]</td>
 	</tr>
 	<tr>
 		<td><a id="OPEN_FILE_BINARY"></a>OPEN_FILE_BINARY</td>

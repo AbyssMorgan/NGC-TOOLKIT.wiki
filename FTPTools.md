@@ -114,7 +114,7 @@ Rules:
 
 
 
-<a id="deleteemptyfolders"></a>
+<a id="tool-t2-8"></a>
 # Delete empty folders
 
 This tool is used for delete empty folders from ftp.
@@ -139,7 +139,7 @@ Data entered:
 <a id="copyfilesfromftptoftp"></a>
 # Copy files from FTP to FTP
 
-This tool is used for copy files from ftp to another/same ftp
+This tool is used for copy files from ftp to another/same ftp.
 
 Data entered:
 - Source label / ID
@@ -159,7 +159,7 @@ Rules:
 <a id="importfilezillaxml"></a>
 # Import FileZilla XML
 
-This tool is used for import XML file from FileZilla export
+This tool is used for import XML file from FileZilla export.
 
 Data entered:
 - XML file (Valid FileZilla xml file containing one or multiple servers data)

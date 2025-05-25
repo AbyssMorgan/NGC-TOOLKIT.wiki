@@ -1,4 +1,4 @@
-<a id="mergevideoaudio"></a>
+<a id="tool-m1-0"></a>
 # Merge: Video + Audio
 
 This tool is used for merge video channel from one folder and audio from second folder.
@@ -16,7 +16,7 @@ Support:
 
 
 
-<a id="mediatools"></a>
+<a id="tool-m1-1"></a>
 # Merge: Video + SRT
 
 This tool is used for merge video and subtitles in .srt format.
@@ -36,7 +36,7 @@ Config:
 
 
 
-<a id="avatargenerator"></a>
+<a id="tool-m1-2"></a>
 # Avatar Generator
 
 This tool is used for generate avatars from images.
@@ -50,19 +50,18 @@ Rules:
 - This tool copy full directory structure
 
 Config:
-- [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions
 - [AVATAR_GENERATOR_VARIANTS](Config#user-content-avatar_generator_variants) - distance variants
 
 
 
-<a id="videofetchmediainfo"></a>
-# Video: Fetch media info
+<a id="tool-m1-3"></a>
+# Fetch media info (Video)
 
-This tools is used for get media info and write into csv format file
+This tool is used for get media info and write into csv format file.
 
 Data entered:
 - Input: (one folder)
-- Output (Empty, same as input)
+- Output (one folder)
 - Generate checksum if .md5 file not found
 
 Rules:
@@ -70,13 +69,11 @@ Rules:
 - Cache is saved into output folder as "MediaInfo.gz-ini"
 
 Config:
-- [EXTENSIONS_VIDEO](Config#user-content-extensions_video) - scanned video extensions (Can be extended with all ffmpeg supported extensions)
 - [CSV_SEPARATOR](Config#user-content-csv_separator) - csv separator
-- [QUALITY_SUFFIX](Config#user-content-quality_suffix) - quality suffix
 
 
 
-<a id="imageconverter"></a>
+<a id="tool-m1-4"></a>
 # Image converter
 
 This tool is used for convert images.
@@ -91,7 +88,6 @@ Rules:
 - This tool will inform you when input folder contains unsupported files
 
 Config:
-- [EXTENSIONS_PHOTO](Config#user-content-extensions_photo) - scanned image extensions
 - [COMPRESS_LEVEL_WEBP](Config#user-content-compress_level_webp)
 - [COMPRESS_LEVEL_PNG](Config#user-content-compress_level_png)
 - [COMPRESS_LEVEL_JPEG](Config#user-content-compress_level_jpeg)
@@ -99,13 +95,85 @@ Config:
 
 
 
-<a id="identmimetype"></a>
+<a id="tool-m1-5"></a>
 # Ident mime type
 
-This tool is used to fix files extension by detecting mime type
+This tool is used to fix files extension by detecting mime type.
 
 Data entered:
-- Folders (one or multiple, you can add more after confirm due to console limitations)
+- Folders (one or multiple)
 
 Rules:
 - The tool will also scan files without extension
+
+
+
+<a id="tool-m1-6"></a>
+# Extract video
+
+This tool is used to extract all video tracks from video container.
+
+Data entered:
+- Input (Folder)
+- Output (Folder)
+
+Rules:
+- Add index and language suffix into file name.
+
+
+
+<a id="tool-m1-7"></a>
+# Extract audio
+
+This tool is used to extract all audio tracks from video container.
+
+Data entered:
+- Input (Folder)
+- Output (Folder)
+
+Rules:
+- Add index and language suffix into file name.
+
+
+
+<a id="tool-m1-8"></a>
+# Extract subtitles
+
+This tool is used to extract all subtitles tracks from video container.
+
+Data entered:
+- Input (Folder)
+- Output (Folder)
+
+Rules:
+- Add index and language suffix into file name.
+
+
+
+<a id="tool-m1-9"></a>
+# Validate subtitles (SRT)
+
+This tool is used for validate subtitle files in SRT format.
+
+Data entered:
+- Folders (one or multiple)
+
+Rules:
+- Validate timecode format.
+- Validate timecode range.
+- Validate timestamps overlaps.
+
+
+
+<a id="tool-m1-10"></a>
+# Compare subtitles (SRT)
+
+This tool is used for compare timestamp two sets of subtitles in SRT format.
+
+Data entered:
+- Input (Folder A)
+- Input (Folder B)
+
+Rules:
+- Comparison is two side.
+- Names must be same in both folders.

@@ -1,4 +1,4 @@
-<a id="DeleteEmptyFolders"></a>
+<a id="tool-d1-0"></a>
 # Delete empty folders
 
 This tool is used for recursive delete all empty directories.
@@ -8,7 +8,7 @@ Data entered:
 
 
 
-<a id="ForceLoadIcon"></a>
+<a id="tool-d1-1"></a>
 # Force load icon \(desktop.ini\)
 
 This tool is used for force load icons on Windows set in desktop.ini
@@ -18,7 +18,7 @@ Data entered:
 
 
 
-<a id="CountFiles"></a>
+<a id="tool-d1-2"></a>
 # Count files in every folder
 
 This tool is used for count files in every directory and subdirectories.
@@ -41,7 +41,7 @@ Example results:
 
 
 
-<a id="CloneFolderStructure"></a>
+<a id="tool-d1-3"></a>
 # Clone folder structure
 
 This tool is used for copy the complete directory structure.
