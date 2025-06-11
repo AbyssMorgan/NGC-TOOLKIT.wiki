@@ -118,8 +118,8 @@
   * 6  - [Update guard: Update changed files](CheckFileIntegrity#user-content-updatechanged)
   * 7  - [Update guard: Update missing + unknown](CheckFileIntegrity#user-content-updatemissingandunknown)
 * O2 - [ADM File Converter](ADMFileConverter)
-  * 0 - [Ini converter \(INI <=> GZ-INI\)](ADMFileConverter#user-content-iniconverter)
-  * 1 - [ADM Journal converter \(ADM-JOURNAL => Text\)](ADMFileConverter#user-content-admjournalconverter)
+  * 0  - [Ini converter \(INI <=> GZ-INI\)](ADMFileConverter#user-content-iniconverter)
+  * 1  - [ADM Journal converter \(ADM-JOURNAL => Text\)](ADMFileConverter#user-content-admjournalconverter)
 * H - Help
   * 0  - Show documentation
   * 1  - Open config folder
@@ -128,4 +128,3 @@
   * 4  - Open program folder
   * 5  - Check for updates
   * 6  - Restore default settings
-  * 7  - Install .ngcs script support (Windows)
