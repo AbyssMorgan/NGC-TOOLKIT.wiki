@@ -115,7 +115,7 @@ Rules:
 <a id="tool-f1-6"></a>
 # Clone files with structure
 
-This tool is used for sync files with folder structure. 
+This tool is used for sync files with folder structure.
 
 Data entered:
 - Checksum algorithm

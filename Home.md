@@ -22,6 +22,7 @@
   * 1  - [Sort by extension](FileSorter#user-content-tool-f2-1)
   * 2  - [Sort by size](FileSorter#user-content-tool-f2-2)
   * 3  - [Sort by name prefix](FileSorter#user-content-tool-f2-3)
+  * 4  - [Sort by mime type](FileSorter#user-content-tool-f2-4)
 * F3 - [File Names Editor](FileNamesEditor)
   * 0  - [Generate names: CheckSum](FileNamesEditor#user-content-tool-f3-0)
   * 1  - [Generate names: Number \(Video/Images\)](FileNamesEditor#user-content-tool-f3-1)

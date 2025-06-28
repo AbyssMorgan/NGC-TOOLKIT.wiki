@@ -95,6 +95,13 @@ For locate configuration file, run NGC-TOOLKIT and select tool 6 2, then edit \<
 		<td>Specify www url than be called when perform backup <a href="MySQLToolsCurlCallback">more information</a></td>
 	</tr>
 	<tr>
+		<td><a id="BACKUP_CURL_HTTP_VERSION"></a>BACKUP_CURL_HTTP_VERSION</td>
+		<td>Int</td>
+		<td>2</td>
+		<td>Curl Http Version</td>
+		<td>Determine http version for requests</td>
+	</tr>
+	<tr>
 		<td><a id="BACKUP_QUERY_LIMIT"></a>BACKUP_QUERY_LIMIT</td>
 		<td>Integer</td>
 		<td>50000</td>

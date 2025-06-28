@@ -93,3 +93,16 @@ C:\Example\C\Carmine Cube.mp3
 C:\Example\E\Electric Angel.mp3
 C:\Example\E\Electro Saturator.mp3
 ```
+
+
+
+<a id="tool-f2-1"></a>
+# Sort by mime type
+
+This tool is used for sort files by mime type.
+
+Data entered:
+- Folders (one or multiple)
+
+Rules:
+- The output directory will be created in processed file folder.
