@@ -58,7 +58,7 @@ Config:
 
 
 <a id="tool-f3-3"></a>
-# Generate series name: S00E00 etc.
+# Generate series name: S00E00, S00E00-E00, SP00E00, SP00E00-E00 etc.
 
 This tool is used for escape file name to S00E00 format.
 
