@@ -148,7 +148,6 @@ Data entered:
 - FTP input (One output ftp folder)
 - Extensions (Empty for all, separate with spaces for multiple)
 - Name filter (Empty for none, separate with spaces for multiple)
-- Create empty folders (Y/N) (If used, then first step is clone full folder structure)
 
 Rules:
 - If name filter used: operate only files when name contain one of filter
