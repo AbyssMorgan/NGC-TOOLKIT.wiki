@@ -11,6 +11,10 @@ Data entered:
 - DB Name (Type * for none)
 - DB User
 - DB Pass
+- DB SSL
+- SSL CA (Optional)
+- SSL Cert (Optional)
+- SSL Key (Optional)
 - Backup structure (Y/N)
 - Backup data (Y/N)
 - Compress after backup (Y/N)

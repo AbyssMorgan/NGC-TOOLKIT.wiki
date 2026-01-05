@@ -12,7 +12,7 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 	</tr>
 	<tr>
 		<td><a id="ACTION_AFTER_DUPLICATE"></a>ACTION_AFTER_DUPLICATE</td>
-		<td>Enum</td>
+		<td>String</td>
 		<td>RENAME</td>
 		<td>RENAME / DELETE</td>
 		<td>Determine action after detect duplicate</td>
@@ -131,10 +131,45 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 	</tr>
 	<tr>
 		<td><a id="BACKUP_COMPRESS_TYPE"></a>BACKUP_COMPRESS_TYPE</td>
-		<td>Enum</td>
+		<td>String</td>
 		<td>7z</td>
 		<td>7z / zip / bzip2 / gzip / tar / wim / xz</td>
 		<td>Compression type</td>
+	</tr>
+	<tr>
+		<td><a id="BACKUP_COMPRESS_METHOD"></a>BACKUP_COMPRESS_METHOD</td>
+		<td>String</td>
+		<td>lzma2</td>
+		<td>lzma / lzma2 / ppmd / bzip2 / deflate</td>
+		<td>Compression algorithm used by the archiver</td>
+	</tr>
+	<tr>
+		<td><a id="BACKUP_COMPRESS_DICTIONARY_SIZE"></a>BACKUP_COMPRESS_DICTIONARY_SIZE</td>
+		<td>String</td>
+		<td>32M</td>
+		<td>64K / 1M / 2M / 4M / 8M / 16M / 32M / 64M / 128M</td>
+		<td>Dictionary size used by the compression algorithm (higher = better compression, more RAM)</td>
+	</tr>
+	<tr>
+		<td><a id="BACKUP_COMPRESS_WORD_SIZE"></a>BACKUP_COMPRESS_WORD_SIZE</td>
+		<td>Integer</td>
+		<td>32</td>
+		<td>8 – 273</td>
+		<td>Number of fast bytes (word size) used during compression</td>
+	</tr>
+	<tr>
+		<td><a id="BACKUP_COMPRESS_SOLID_BLOCK"></a>BACKUP_COMPRESS_SOLID_BLOCK</td>
+		<td>Boolean</td>
+		<td>off</td>
+		<td>on / off</td>
+		<td>Enables or disables solid compression block</td>
+	</tr>
+	<tr>
+		<td><a id="BACKUP_COMPRESS_MAX_THREADS"></a>BACKUP_COMPRESS_MAX_THREADS</td>
+		<td>Integer</td>
+		<td>1</td>
+		<td>1 – number of CPU threads</td>
+		<td>Maximum number of CPU threads used for compression</td>
 	</tr>
 	<tr>
 		<td><a id="OPEN_LOG_EVENT"></a>OPEN_LOG_EVENT</td>
