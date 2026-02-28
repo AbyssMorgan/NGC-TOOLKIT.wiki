@@ -188,7 +188,7 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 	<tr>
 		<td><a id="WRITE_BUFFER_SIZE"></a>WRITE_BUFFER_SIZE</td>
 		<td>String</td>
-		<td>64 MiB</td>
+		<td>64 KiB</td>
 		<td>Integer + unit: B, KiB, MiB, GiB, TiB, PiB, EiB, ZiB, YiB</td>
 		<td>Determine how much bytes will be buffered before write into file</td>
 	</tr>
@@ -253,6 +253,13 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>-</td>
 		<td>Folder for generated data</td>
 	</tr>
+	<tr>
+		<td><a id="VOLUME_INFO_SEARCH_FOLDERS"></a>VOLUME_INFO_SEARCH_FOLDERS</td>
+		<td>String</td>
+		<td>null</td>
+		<td>Separate with ; for multiple values</td>
+		<td>Folder for search volumes</td>
+	</tr>
 </table>
 
 # Config (Linux)
@@ -286,6 +293,13 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>-</td>
 		<td>Determine GUI program for open files</td>
 	</tr>
+	<tr>
+		<td><a id="VOLUME_INFO_SEARCH_FOLDERS"></a>VOLUME_INFO_SEARCH_FOLDERS</td>
+		<td>String</td>
+		<td>/media;/mnt</td>
+		<td>Separate with ; for multiple values</td>
+		<td>Folder for search volumes</td>
+	</tr>
 </table>
 
 # Config (Mac OS)
@@ -318,5 +332,12 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>xdg-open | nautilus | dolphin</td>
 		<td>-</td>
 		<td>Determine GUI program for open files</td>
+	</tr>
+	<tr>
+		<td><a id="VOLUME_INFO_SEARCH_FOLDERS"></a>VOLUME_INFO_SEARCH_FOLDERS</td>
+		<td>String</td>
+		<td>/media;/mnt</td>
+		<td>Separate with ; for multiple values</td>
+		<td>Folder for search volumes</td>
 	</tr>
 </table>
