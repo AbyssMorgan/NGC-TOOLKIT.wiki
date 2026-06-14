@@ -182,7 +182,7 @@ For locate configuration file, run NGC-TOOLKIT and select tool 6 2, then edit \<
 		<td><a id="BACKUP_COMPRESS_WORD_SIZE"></a>BACKUP_COMPRESS_WORD_SIZE</td>
 		<td>Integer</td>
 		<td>32</td>
-		<td>8 – 273</td>
+		<td>8 - 273</td>
 		<td>Number of fast bytes (word size) used during compression</td>
 	</tr>
 	<tr>
@@ -196,7 +196,7 @@ For locate configuration file, run NGC-TOOLKIT and select tool 6 2, then edit \<
 		<td><a id="BACKUP_COMPRESS_MAX_THREADS"></a>BACKUP_COMPRESS_MAX_THREADS</td>
 		<td>Integer</td>
 		<td>1</td>
-		<td>1 – number of CPU threads</td>
+		<td>1 - number of CPU threads</td>
 		<td>Maximum number of CPU threads used for compression</td>
 	</tr>
 	<tr>
