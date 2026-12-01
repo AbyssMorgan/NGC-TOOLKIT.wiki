@@ -2,7 +2,7 @@
 
 #### Windows
 1. Install Microsoft Visual C++ Redistributable for Visual Studio 2019 if you don't have
-2. Install [NGC-UTILITIES](https://github.com/AbyssMorgan/NGC-TOOLKIT/releases) (once)
+2. Install [NGC-UTILITIES v1.5.0](https://drive.google.com/file/d/1gEuVbLzm7Q-xzk6vFL-pF49Hc4Qul32v/view) once.
 3. Install [NGC-TOOLKIT](https://github.com/AbyssMorgan/NGC-TOOLKIT/releases)
 
 #### Linux
