@@ -220,13 +220,6 @@ For locate configuration file, run NGC-TOOLKIT and select tool "H 1", then edit 
 		<td>-</td>
 		<td>Determine compress quality</td>
 	</tr>
-	<tr>
-		<td><a id="COLOR"></a>COLOR</td>
-		<td>String</td>
-		<td>9F</td>
-		<td>Windows CMD colors palette</td>
-		<td>Sets the color of the console</td>
-	</tr>
 </table>
 
 # Config (Windows)
