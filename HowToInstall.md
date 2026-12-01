@@ -14,6 +14,8 @@
 
 This guide describes the installation of PHP 8.6 CLI with the following extensions:
 
+### Required extensions
+
 - `php8.6-cli`
 - `php8.6-bcmath`
 - `php8.6-bz2`
@@ -23,11 +25,18 @@ This guide describes the installation of PHP 8.6 CLI with the following extensio
 - `php8.6-mbstring`
 - `php8.6-sqlite3`
 - `php8.6-zip`
-- `php8.6-imagick`
 - `php8.6-fileinfo`
 - `php8.6-readline`
 
-> **Note:** Package names vary by distribution. Some extensions, such as `fileinfo` and `readline`, are included in other packages and do not require a separate package installation.
+### Feature-specific extensions
+
+- `php8.6-imagick` — required for media image processing on Linux and for the NGC face detector
+- `php8.6-ftp` — required only for FTP Tools
+- `php8.6-mysql` — provides PDO MySQL (`PDO_MySQL`), required only for MySQL Tools
+
+For Debian and Ubuntu, package names use the PHP version prefix. On RPM-based distributions and Arch Linux, packages normally use names without the PHP version number.
+
+> **Note:** `fileinfo` and `readline` are often included in the CLI/common package. The `imagick`, FTP and MySQL extensions are not needed to launch every basic function, but must be present before using the corresponding tools.
 
 ---
 
@@ -61,14 +70,30 @@ sudo apt update
 ```bash
 sudo apt install -y \
     php8.6-cli \
-    php8.6-common \
-    php8.6-mbstring \
-    php8.6-readline \
+    php8.6-bcmath \
+    php8.6-bz2 \
     php8.6-curl \
-    php8.6-sqlite3
+    php8.6-gd \
+    php8.6-intl \
+    php8.6-mbstring \
+    php8.6-sqlite3 \
+    php8.6-zip \
+    php8.6-imagick \
+    php8.6-fileinfo \
+    php8.6-readline \
+    php8.6-ftp \
+    php8.6-mysql
 ```
 
 The `fileinfo` extension is included in `php8.6-common`.
+
+### Verify the installation
+
+```bash
+php -v
+
+php -m | grep -E 'bcmath|bz2|curl|gd|intl|mbstring|sqlite3|zip|imagick|ftp|mysql'
+```
 
 ---
 
@@ -95,14 +120,30 @@ If the PPA does not yet provide packages for a particular Ubuntu version, check 
 ```bash
 sudo apt install -y \
     php8.6-cli \
-    php8.6-common \
-    php8.6-mbstring \
-    php8.6-readline \
+    php8.6-bcmath \
+    php8.6-bz2 \
     php8.6-curl \
-    php8.6-sqlite3
+    php8.6-gd \
+    php8.6-intl \
+    php8.6-mbstring \
+    php8.6-sqlite3 \
+    php8.6-zip \
+    php8.6-imagick \
+    php8.6-fileinfo \
+    php8.6-readline \
+    php8.6-ftp \
+    php8.6-mysql
 ```
 
 The `fileinfo` extension is included in `php8.6-common`.
+
+### Verify the installation
+
+```bash
+php -v
+
+php -m | grep -E 'bcmath|bz2|curl|gd|intl|mbstring|sqlite3|zip|imagick|ftp|mysql'
+```
 
 ---
 
@@ -115,11 +156,21 @@ PHP 8.6 is available in the official repositories of current Fedora releases.
 ```bash
 sudo dnf install -y \
     php-cli \
-    php-common \
-    php-mbstring \
+    php-bcmath \
+    php-bz2 \
     php-curl \
-    php-sqlite3
+    php-gd \
+    php-intl \
+    php-mbstring \
+    php-pdo \
+    php-sqlite3 \
+    php-pecl-zip \
+    php-pecl-imagick \
+    php-common \
+    php-mysqlnd
 ```
+
+Some FTP builds include FTP in `php-common` or `php-cli`; if `php-ftp` is available in the enabled repositories, it may be installed separately. MySQL support is provided by `php-mysqlnd`/PDO MySQL.
 
 Mapping of the required packages:
 
@@ -131,11 +182,15 @@ Mapping of the required packages:
 | php8.6-curl | php-curl |
 | php8.6-sqlite3 | php-sqlite3 |
 | php8.6-fileinfo | php-common |
+| php8.6-imagick | php-pecl-imagick |
+| php8.6-mysql | php-mysqlnd |
+| php8.6-zip | php-pecl-zip |
 
-You can check the PHP version if needed:
+You can check the PHP version and loaded modules:
 
 ```bash
 php -v
+php -m | grep -E 'bcmath|bz2|curl|gd|intl|mbstring|sqlite3|zip|imagick|ftp|mysql'
 ```
 
 ---
@@ -182,13 +237,21 @@ Fedora using DNF 5 requires a different module configuration procedure.
 ```bash
 sudo dnf install -y \
     php-cli \
-    php-common \
-    php-mbstring \
+    php-bcmath \
+    php-bz2 \
     php-curl \
-    php-sqlite3
+    php-gd \
+    php-intl \
+    php-mbstring \
+    php-pdo \
+    php-sqlite3 \
+    php-pecl-zip \
+    php-pecl-imagick \
+    php-common \
+    php-mysqlnd
 ```
 
-`readline` is provided by the CLI package, while `fileinfo` is provided by `php-common`.
+`readline` is provided by `php-cli`, `fileinfo` by `php-common`, and MySQL support by `php-mysqlnd`/PDO MySQL. Install the FTP extension as `php-ftp` if it is available in the enabled repositories.
 
 ---
 
@@ -201,28 +264,29 @@ PHP 8.6 is available in Arch Linux's official Extra repository.
 ```bash
 sudo pacman -Syu
 
-sudo pacman -S --needed php
+sudo pacman -S --needed php php-mysql php-imagick
 ```
 
-The `php` package includes the CLI interpreter and standard extensions, including:
+The `php` package includes the CLI interpreter and commonly used extensions. If the FTP extension is not loaded, install it from the PHP package set available for the enabled repositories.
+
+The following PHP modules should be enabled for NGC-TOOLKIT:
 
 - mbstring
 - readline
 - curl
 - sqlite3
 - fileinfo
-
-There is no need to install a separate package for every extension.
+- ftp
+- mysql or mysqli/PDO MySQL
+- imagick
 
 ### Verification
 
 ```bash
 php -v
-
 php -m
+php --ri PDO | grep -i mysql
 ```
-
-> Arch Linux is a rolling-release distribution. The PHP version in the official repository may change with updates.
 
 ---
 
