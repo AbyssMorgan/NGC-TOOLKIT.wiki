@@ -8,9 +8,9 @@
 #### Linux
 
 1. Install PHP for you distribution (8.4 - 8.6)
-2. Download ``NGC-TOOLKIT-v3.0.0-PHP-8.6.ngcp``
-3. Add executable permission via chmod +x ``NGC-TOOLKIT-v3.0.0-PHP-8.6.ngcp``
-4. Run ``NGC-TOOLKIT-v3.0.0-PHP-8.6.ngcp``
+2. Download ``NGC-TOOLKIT-v3.0.1-PHP-8.6.ngcp``
+3. Add executable permission via chmod +x ``NGC-TOOLKIT-v3.0.1-PHP-8.6.ngcp``
+4. Run ``NGC-TOOLKIT-v3.0.1-PHP-8.6.ngcp``
 
 This guide describes the installation of PHP 8.6 CLI with the following extensions:
 
